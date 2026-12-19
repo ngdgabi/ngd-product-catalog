@@ -1,0 +1,3122 @@
+{
+  "generatedAt": "2026-12-19",
+  "owner": "Dr. habil. Nagy Gábor Dániel · NGD Atlas",
+  "totalCount": 129,
+  "liveWebCount": 28,
+  "githubCount": 79,
+  "items": [
+    {
+      "sku": "K1-01",
+      "category": "K1",
+      "categoryName": "AI/ML es Adattudomanyi Kurzusok",
+      "name": "Master AI & CS Learning Hub (Portal)",
+      "languages": [
+        "HU",
+        "EN",
+        "ZH"
+      ],
+      "platform": "Web (Vite/React)",
+      "status": "LIVE",
+      "portal": "academy.ngdatlas.com",
+      "model": "Freemium / All-Access Portal",
+      "priceHuf": "49900 Ft/ev",
+      "priceIntl": "$129/ev",
+      "notes": "3 studio + 10 offline konyv integralt kozpontja (live :4170 + Study Hub :8770)",
+      "liveUrl": "",
+      "githubUrl": "https://github.com/ngdgabi/learning-hub",
+      "quickWinRank": 0,
+      "personas": [
+        "ai-engineer",
+        "researcher"
+      ]
+    },
+    {
+      "sku": "K1-02",
+      "category": "K1",
+      "categoryName": "AI/ML es Adattudomanyi Kurzusok",
+      "name": "RL Mastery Studio (Megerositeses tanulas)",
+      "languages": [
+        "HU",
+        "EN",
+        "ZH"
+      ],
+      "platform": "Web + Python 3.12 + MD",
+      "status": "LIVE",
+      "portal": "academy.ngdatlas.com",
+      "model": "Freemium alap + Fizetos PRO/Labor",
+      "priceHuf": "11900-18900 Ft",
+      "priceIntl": "$29-$49",
+      "notes": "Z. Huang forrascitacio; fizetos reteg a PRO/labor/konyv (live :4179)",
+      "liveUrl": "",
+      "githubUrl": "https://github.com/ngdgabi/rl-mastery-course",
+      "quickWinRank": 0,
+      "personas": [
+        "ai-engineer",
+        "researcher"
+      ]
+    },
+    {
+      "sku": "K1-03",
+      "category": "K1",
+      "categoryName": "AI/ML es Adattudomanyi Kurzusok",
+      "name": "Neural Network Mastery Studio (+ MicroGrad)",
+      "languages": [
+        "HU",
+        "EN",
+        "ZH"
+      ],
+      "platform": "Web + Python 3.12 + MD",
+      "status": "LIVE",
+      "portal": "academy.ngdatlas.com",
+      "model": "Freemium alap + Fizetos PRO/Labor",
+      "priceHuf": "11900-18900 Ft",
+      "priceIntl": "$29-$49",
+      "notes": "10 modul + 45 soros MicroGrad + 10 labor (live :4180)",
+      "liveUrl": "",
+      "githubUrl": "https://github.com/ngdgabi/nn-mastery-course",
+      "quickWinRank": 0,
+      "personas": [
+        "ai-engineer",
+        "researcher"
+      ]
+    },
+    {
+      "sku": "K1-04",
+      "category": "K1",
+      "categoryName": "AI/ML es Adattudomanyi Kurzusok",
+      "name": "Frontier LLM Studio (Plato's Key & MoLA)",
+      "languages": [
+        "HU",
+        "EN",
+        "ZH"
+      ],
+      "platform": "Web + Python 3.12 + MD",
+      "status": "LIVE",
+      "portal": "academy.ngdatlas.com",
+      "model": "Premium kutatasi kurzus + All-Access",
+      "priceHuf": "14900-18900 Ft",
+      "priceIntl": "$39-$49",
+      "notes": "Stanford & ByteDance arXiv tudomanyos forrascitacio (live :4181)",
+      "liveUrl": "",
+      "githubUrl": "https://github.com/ngdgabi/frontier-llm-course",
+      "quickWinRank": 0,
+      "personas": [
+        "ai-engineer",
+        "researcher"
+      ]
+    },
+    {
+      "sku": "K1-05",
+      "category": "K1",
+      "categoryName": "AI/ML es Adattudomanyi Kurzusok",
+      "name": "Melytanulasi Architekturak (1. kurzus)",
+      "languages": [
+        "HU",
+        "EN",
+        "ZH"
+      ],
+      "platform": "Statikus HTML/JS (GitHub Pages + Local :8765)",
+      "status": "LIVE",
+      "portal": "academy.ngdatlas.com",
+      "model": "Ingyenes Lead Magnet (MIT)",
+      "priceHuf": "0 Ft",
+      "priceIntl": "$0",
+      "notes": "49 SVG abra + 104 kviz; lokalis :8765 + GitHub Pages live",
+      "liveUrl": "https://ngdgabi.github.io/dl-tanulo-app/",
+      "githubUrl": "https://github.com/ngdgabi/deep-learning-architectures-tutor",
+      "quickWinRank": 0,
+      "personas": [
+        "ai-engineer",
+        "researcher"
+      ]
+    },
+    {
+      "sku": "K1-06",
+      "category": "K1",
+      "categoryName": "AI/ML es Adattudomanyi Kurzusok",
+      "name": "LLM-Tanitomotorok (2. kurzus)",
+      "languages": [
+        "HU",
+        "EN",
+        "ZH"
+      ],
+      "platform": "Statikus HTML/JS (GitHub Pages + Local :8766)",
+      "status": "LIVE",
+      "portal": "academy.ngdatlas.com",
+      "model": "Ingyenes Lead Magnet (MIT)",
+      "priceHuf": "0 Ft",
+      "priceIntl": "$0",
+      "notes": "16 lecke + 13 labor + 1154 fustteszt; lokalis :8766 + GitHub Pages live",
+      "liveUrl": "https://ngdgabi.github.io/llm-training-engines-tutor/",
+      "githubUrl": "https://github.com/ngdgabi/llm-training-engines-tutor",
+      "quickWinRank": 0,
+      "personas": [
+        "ai-engineer",
+        "researcher"
+      ]
+    },
+    {
+      "sku": "K1-07",
+      "category": "K1",
+      "categoryName": "AI/ML es Adattudomanyi Kurzusok",
+      "name": "Inferenciamotor-muhely (LLM Inference)",
+      "languages": [
+        "HU",
+        "EN",
+        "ZH"
+      ],
+      "platform": "3x Offline HTML (:8767 + GitHub Pages) + PDF/DOCX + 12 Python Labor",
+      "status": "LIVE",
+      "portal": "academy.ngdatlas.com",
+      "model": "Egyszeri csomag / All-Access",
+      "priceHuf": "11900-14900 Ft",
+      "priceIntl": "$29",
+      "notes": "15 modul (KV-cache / PagedAttention / Speculative) 3 nyelven — live :8767 + GitHub Pages + GitHub repo",
+      "liveUrl": "https://ngdgabi.github.io/ngd-study-academy/llm-inference/",
+      "githubUrl": "https://github.com/ngdgabi/llm-inferencia-kurzus",
+      "quickWinRank": 0,
+      "personas": [
+        "ai-engineer",
+        "researcher"
+      ]
+    },
+    {
+      "sku": "K1-08",
+      "category": "K1",
+      "categoryName": "AI/ML es Adattudomanyi Kurzusok",
+      "name": "SEM-iskola (AMOS + Ingyenes: jamovi · JASP · R lavaan · Onyx)",
+      "languages": [
+        "HU",
+        "EN",
+        "ZH"
+      ],
+      "platform": "3x Offline HTML + 3x PDF (232-246 o.) + R/lavaan",
+      "status": "LIVE",
+      "portal": "academy.ngdatlas.com",
+      "model": "Egyszeri csomag + Intezmenyi licenc",
+      "priceHuf": "12900-19900 Ft",
+      "priceIntl": "$39-$59",
+      "notes": "QUICK WIN #3; 16 modul HU/EN/ZH + ingyenes AMOS-alternativak; China-Safe",
+      "liveUrl": "",
+      "githubUrl": "",
+      "quickWinRank": 3,
+      "personas": [
+        "ai-engineer",
+        "researcher"
+      ]
+    },
+    {
+      "sku": "K1-09",
+      "category": "K1",
+      "categoryName": "AI/ML es Adattudomanyi Kurzusok",
+      "name": "Modellmuhely (LLM matek & gazdasagtan)",
+      "languages": [
+        "HU",
+        "EN",
+        "ZH"
+      ],
+      "platform": "HTML (:8768) + PDF + PPTX + NumPy + SCORM 1.2",
+      "status": "LIVE",
+      "portal": "academy.ngdatlas.com",
+      "model": "Egyetemi SCORM B2E + Pro csomag",
+      "priceHuf": "19900 Ft / 350e+ B2E",
+      "priceIntl": "$49 / $990+ B2E",
+      "notes": "33 fajlos komplett LMS/SCORM 1.2 csomag — live :8768",
+      "liveUrl": "",
+      "githubUrl": "",
+      "quickWinRank": 0,
+      "personas": [
+        "ai-engineer",
+        "researcher"
+      ]
+    },
+    {
+      "sku": "K1-10",
+      "category": "K1",
+      "categoryName": "AI/ML es Adattudomanyi Kurzusok",
+      "name": "NCM (Next-Concept Modeling — arXiv:2610.14162) 3-Nyelvu Kurzus & Kiserlet",
+      "languages": [
+        "HU",
+        "EN",
+        "ZH"
+      ],
+      "platform": "3x Offline HTML (:8769) + 20 o. PDF + PPTX + Python (ncm_toy.py)",
+      "status": "LIVE",
+      "portal": "academy.ngdatlas.com",
+      "model": "All-Access bonusz / Onallo 3-nyelvu csomag",
+      "priceHuf": "11900 Ft",
+      "priceIntl": "$29",
+      "notes": "Stanford/Together AI 3-nyelvu web (:8769) + 20 o. PDF + PPTX + GitHub repo kesz!",
+      "liveUrl": "",
+      "githubUrl": "https://github.com/ngdgabi/ncm-tananyag",
+      "quickWinRank": 0,
+      "personas": [
+        "ai-engineer",
+        "researcher"
+      ]
+    },
+    {
+      "sku": "K1-11",
+      "category": "K1",
+      "categoryName": "AI/ML es Adattudomanyi Kurzusok",
+      "name": "Neuronmuhely — 22-Modulos Neuralis Halok & IBM SPSS Neural Networks Kurzus",
+      "languages": [
+        "HU",
+        "EN",
+        "ZH"
+      ],
+      "platform": "3x Offline HTML (:8771 + GitHub Pages) + 22x PPTX/PDF Diasor + 15 MB PDF/4.7 MB DOCX + NumPy Labor + SPSS",
+      "status": "LIVE",
+      "portal": "academy.ngdatlas.com",
+      "model": "Egyszeri csomag (SEM-iskola parja!) + Egyetemi licenc",
+      "priceHuf": "14900-19900 Ft",
+      "priceIntl": "€39-€59",
+      "notes": "22 modul + 217 teszt + 10 interaktiv eszkoz 3 nyelven (HU/EN/ZH) + 22 PPTX/PDF diasor + scikit-learn; live :8771 + GitHub Pages",
+      "liveUrl": "https://ngdgabi.github.io/ngd-study-academy/neuron-workshop/",
+      "githubUrl": "https://github.com/ngdgabi/neuronmuhely",
+      "quickWinRank": 0,
+      "personas": [
+        "ai-engineer",
+        "researcher"
+      ]
+    },
+    {
+      "sku": "K1-12",
+      "category": "K1",
+      "categoryName": "AI/ML es Adattudomanyi Kurzusok",
+      "name": "RULES Normative Reasoning Course (\"Can LLMs Understand Human Rules?\" arXiv:2611.30522)",
+      "languages": [
+        "HU",
+        "EN",
+        "ZH"
+      ],
+      "platform": "Offline Zero-CDN HTML (:4186) + SVG Pipeline + GPT-OSS-120B Teszt",
+      "status": "LIVE",
+      "portal": "academy.ngdatlas.com",
+      "model": "Premium kutatasi kurzus / All-Access",
+      "priceHuf": "14900 Ft",
+      "priceIntl": "$39",
+      "notes": "Levine et al. (2026) RULES benchmark 3-nyelvu interaktiv kurzus + empirikus validacio (:4186)",
+      "liveUrl": "",
+      "githubUrl": "https://github.com/ngdgabi/rules-normative-course",
+      "quickWinRank": 0,
+      "personas": [
+        "ai-engineer",
+        "researcher"
+      ]
+    },
+    {
+      "sku": "K1-13",
+      "category": "K1",
+      "categoryName": "AI/ML es Adattudomanyi Kurzusok",
+      "name": "Finomhangolas Otthon es Berelt GPU-n (3-Nyelvu Kurzus + MLX LoRA Kiserlet)",
+      "languages": [
+        "HU",
+        "EN",
+        "ZH"
+      ],
+      "platform": "3-nyelvu Web Kurzus + Saját MLX LoRA Replikacio",
+      "status": "LIVE",
+      "portal": "academy.ngdatlas.com",
+      "model": "Egyszeri csomag / All-Access",
+      "priceHuf": "12900-16900 Ft",
+      "priceIntl": "$35-$45",
+      "notes": "Lokalis Apple Silicon MLX LoRA + felhos GPU finomhangolas 3 nyelven (HU/EN/ZH)",
+      "liveUrl": "",
+      "githubUrl": "https://github.com/ngdgabi/finomhangolas-tananyag",
+      "quickWinRank": 0,
+      "personas": [
+        "ai-engineer",
+        "researcher"
+      ]
+    },
+    {
+      "sku": "K1-14",
+      "category": "K1",
+      "categoryName": "AI/ML es Adattudomanyi Kurzusok",
+      "name": "Quant Bible Academy (MIT Quant Bible + Moskowitz TSMOM + 151 Trading Strategies)",
+      "languages": [
+        "HU",
+        "EN",
+        "ZH"
+      ],
+      "platform": "Zero-Dep Offline HTML/JS (:4202) + 11 Fejezet + 151-Strategia Enciklopedia + Laborok",
+      "status": "LIVE",
+      "portal": "academy.ngdatlas.com",
+      "model": "Premium Quant Kurzus / All-Access",
+      "priceHuf": "19900-29900 Ft",
+      "priceIntl": "$49-$79",
+      "notes": "MIT Quant Bible + Moskowitz-Ooi-Pedersen (2012) + Kakushadze & Serur (2018) 151 Trading Strategies 3 nyelven (:4202)",
+      "liveUrl": "",
+      "githubUrl": "https://github.com/ngdgabi/quant-bible-academy",
+      "quickWinRank": 0,
+      "personas": [
+        "ai-engineer",
+        "researcher"
+      ]
+    },
+    {
+      "sku": "K1-15",
+      "category": "K1",
+      "categoryName": "AI/ML es Adattudomanyi Kurzusok",
+      "name": "Game Theory Bible Academy (Maschler-Solan-Zamir + 18 Interaktiv Szimulator)",
+      "languages": [
+        "HU",
+        "EN",
+        "ZH"
+      ],
+      "platform": "Zero-Dep Offline HTML/JS (:4204) + Nash/Shapley/Aukcio/Evolucios Laborok",
+      "status": "LIVE",
+      "portal": "academy.ngdatlas.com",
+      "model": "Premium Kurzus / All-Access",
+      "priceHuf": "16900-24900 Ft",
+      "priceIntl": "$45-$65",
+      "notes": "Maschler-Solan-Zamir teljes jatekelmeleti feldolgozas interaktiv 3-nyelvu laborokkal (:4204)",
+      "liveUrl": "",
+      "githubUrl": "https://github.com/ngdgabi/game-theory-bible-academy",
+      "quickWinRank": 0,
+      "personas": [
+        "ai-engineer",
+        "researcher"
+      ]
+    },
+    {
+      "sku": "K1-16",
+      "category": "K1",
+      "categoryName": "AI/ML es Adattudomanyi Kurzusok",
+      "name": "Optimization Bible Academy (Kochenderfer & Wheeler MIT Press 2nd Ed. 2026)",
+      "languages": [
+        "HU",
+        "EN",
+        "ZH"
+      ],
+      "platform": "Zero-Dep Offline HTML/JS (:4206) + 16 Fejezet (24+3) + 18 Labor + 26 Feladat",
+      "status": "LIVE",
+      "portal": "academy.ngdatlas.com",
+      "model": "Premium Kurzus / All-Access",
+      "priceHuf": "16900-24900 Ft",
+      "priceIntl": "$45-$65",
+      "notes": "Teljes 2. kiadas (ADMM, QP, DCP, SPSA, MeZO, SafeOpt, PCE, MDO) + 18 elo szimulator (:4206)",
+      "liveUrl": "",
+      "githubUrl": "https://github.com/ngdgabi/optimization-bible-academy",
+      "quickWinRank": 0,
+      "personas": [
+        "ai-engineer",
+        "researcher"
+      ]
+    },
+    {
+      "sku": "K1-17",
+      "category": "K1",
+      "categoryName": "AI/ML es Adattudomanyi Kurzusok",
+      "name": "Kriptomuhely — Alkalmazott Kriptografia (Boneh & Shoup · 23 Modul · 280 Teszt · 22 Python Labor)",
+      "languages": [
+        "HU"
+      ],
+      "platform": "1.38 MB Offline HTML (:8773) + 16 Interaktiv Eszkoz + 22 Python Labor + 23 PPTX/PDF Diasor + PDF/DOCX Kezikonyv",
+      "status": "LIVE",
+      "portal": "academy.ngdatlas.com",
+      "model": "Premium Kurzus / Egyetemi Licenc",
+      "priceHuf": "16900-24900 Ft",
+      "priceIntl": "$45-$65",
+      "notes": "Boneh & Shoup v0.6 teljes magyar feldolgozasa: AES, SHA-3, RSA, ECC, TLS 1.3, ZKP, MPC + fuggetlen tesztvektor-validacio (:8773)",
+      "liveUrl": "",
+      "githubUrl": "https://github.com/ngdgabi/kriptomuhely",
+      "quickWinRank": 0,
+      "personas": [
+        "ai-engineer",
+        "researcher"
+      ]
+    },
+    {
+      "sku": "K1-18",
+      "category": "K1",
+      "categoryName": "AI/ML es Adattudomanyi Kurzusok",
+      "name": "Munkahelyi MI — 24 Oras MA Kurzus (Interaktiv Hallgatoi Alkalmazas)",
+      "languages": [
+        "HU"
+      ],
+      "platform": "4.5 MB Offline HTML (:8775) + Teljes Forras & Ellenorzo Csomag",
+      "status": "LIVE",
+      "portal": "academy.ngdatlas.com",
+      "model": "Egyetemi Kurzus / Vallalati AI Tovabbkepzes",
+      "priceHuf": "14900-24900 Ft",
+      "priceIntl": "$39-$65",
+      "notes": "24 oras MA munkahelyi mesterseges intelligencia interaktiv hallgatoi tananyag (:8775 + GitHub repo)",
+      "liveUrl": "",
+      "githubUrl": "https://github.com/ngdgabi/munkahelyi-mi-kurzus",
+      "quickWinRank": 0,
+      "personas": [
+        "ai-engineer",
+        "researcher"
+      ]
+    },
+    {
+      "sku": "K1-19",
+      "category": "K1",
+      "categoryName": "AI/ML es Adattudomanyi Kurzusok",
+      "name": "NGD Study Academy — Egyseges Hallgatoi Portal (26 Haromnyelvu Kurzus · GitHub Pages)",
+      "languages": [
+        "HU",
+        "EN",
+        "ZH"
+      ],
+      "platform": "Statikus Web Portal (GitHub Pages LIVE · Zero-Login · Offline-Ready)",
+      "status": "LIVE",
+      "portal": "academy.ngdatlas.com",
+      "model": "Ingyenes Kozponti Hallgatoi Inditopult (All-Access Hub)",
+      "priceHuf": "0 Ft (Hub)",
+      "priceIntl": "$0 (Hub)",
+      "notes": "Mind a 26 haromnyelvu interaktiv kurzus egyetlen keresheto, kategoria-szurt nyilvanos webes portalban — GitHub Pages LIVE!",
+      "liveUrl": "https://ngdgabi.github.io/ngd-study-academy/",
+      "githubUrl": "https://github.com/ngdgabi/ngd-study-academy",
+      "quickWinRank": 0,
+      "personas": [
+        "ai-engineer",
+        "researcher"
+      ]
+    },
+    {
+      "sku": "K1-20",
+      "category": "K1",
+      "categoryName": "AI/ML es Adattudomanyi Kurzusok",
+      "name": "Rust Academy — Trilingual Interactive Rust & Agentic AI Engineering",
+      "languages": [
+        "HU",
+        "EN",
+        "ZH"
+      ],
+      "platform": "Statikus Web + Step Debugger + Weather Desk + MCP Studio + Figma + Stripe Kit",
+      "status": "LIVE",
+      "portal": "academy.ngdatlas.com",
+      "model": "Freemium (49 alap) + Pro Builder / Team (Stripe kesz)",
+      "priceHuf": "6990 Ft/ho (4590 Ft eves)",
+      "priceIntl": "$19/mo ($12/mo annual)",
+      "notes": "54 lecke, 6 jatek, Agentic MCP & Wasmtime Pro laborok, Refero+Figma design",
+      "liveUrl": "https://ngdgabi.github.io/rust-academy/",
+      "githubUrl": "https://github.com/ngdgabi/rust-academy",
+      "quickWinRank": 0,
+      "personas": [
+        "ai-engineer",
+        "researcher"
+      ]
+    },
+    {
+      "sku": "K1-21",
+      "category": "K1",
+      "categoryName": "AI/ML es Adattudomanyi Kurzusok",
+      "name": "Quantum Computing Academy (Kvantumszamitastan Akademia)",
+      "languages": [
+        "HU",
+        "EN",
+        "ZH",
+        "DE"
+      ],
+      "platform": "4-nyelvu Web Akadémia + 12 Fejezet + 13 Interaktiv Labor",
+      "status": "LIVE",
+      "portal": "academy.ngdatlas.com",
+      "model": "Freemium / All-Access Portal",
+      "priceHuf": "14900 Ft",
+      "priceIntl": "$39",
+      "notes": "Algoritmusok, komplexitas, kriptografia es kvantum hibajavitas 4 nyelven",
+      "liveUrl": "https://ngdgabi.github.io/quantum-computing-academy/",
+      "githubUrl": "https://github.com/ngdgabi/quantum-computing-academy",
+      "quickWinRank": 0,
+      "personas": [
+        "ai-engineer",
+        "researcher"
+      ]
+    },
+    {
+      "sku": "K1-22",
+      "category": "K1",
+      "categoryName": "AI/ML es Adattudomanyi Kurzusok",
+      "name": "Discrete Math Academy (Diszkret Matematika Akademia)",
+      "languages": [
+        "HU",
+        "EN",
+        "ZH",
+        "DE"
+      ],
+      "platform": "4-nyelvu Web Akadémia + 12 Elo Szimulator",
+      "status": "LIVE",
+      "portal": "academy.ngdatlas.com",
+      "model": "Freemium / All-Access Portal",
+      "priceHuf": "11900 Ft",
+      "priceIntl": "$29",
+      "notes": "Logika, grafelmelet, kombinatorika, szamelmelet 12 szimulatorral",
+      "liveUrl": "https://ngdgabi.github.io/discrete-math-academy/",
+      "githubUrl": "https://github.com/ngdgabi/discrete-math-academy",
+      "quickWinRank": 0,
+      "personas": [
+        "ai-engineer",
+        "researcher"
+      ]
+    },
+    {
+      "sku": "K1-23",
+      "category": "K1",
+      "categoryName": "AI/ML es Adattudomanyi Kurzusok",
+      "name": "Linear Algebra Academy (Linearis Algebra CS & Data Science)",
+      "languages": [
+        "HU",
+        "EN",
+        "ZH",
+        "DE"
+      ],
+      "platform": "4-nyelvu Web Akadémia + Interaktiv Matrix & SVD Szimulatorok",
+      "status": "LIVE",
+      "portal": "academy.ngdatlas.com",
+      "model": "Freemium / All-Access Portal",
+      "priceHuf": "11900 Ft",
+      "priceIntl": "$29",
+      "notes": "Vektorterek, sajatertekek, SVD, PCA adattudomanyhoz 4 nyelven",
+      "liveUrl": "https://ngdgabi.github.io/linear-algebra-academy/",
+      "githubUrl": "https://github.com/ngdgabi/linear-algebra-academy",
+      "quickWinRank": 0,
+      "personas": [
+        "ai-engineer",
+        "researcher"
+      ]
+    },
+    {
+      "sku": "K1-24",
+      "category": "K1",
+      "categoryName": "AI/ML es Adattudomanyi Kurzusok",
+      "name": "Quant Trading Academy (Kvantitativ Kereskedes Akademia)",
+      "languages": [
+        "HU",
+        "EN",
+        "ZH",
+        "DE"
+      ],
+      "platform": "4-nyelvu Web Akadémia + Szimulatorok + Markdown Tankonyv",
+      "status": "LIVE",
+      "portal": "academy.ngdatlas.com",
+      "model": "Premium Kurzus / All-Access",
+      "priceHuf": "19900 Ft",
+      "priceIntl": "$49",
+      "notes": "Statisztikai arbitrazs, portfoliokezeles es backtest szimulator 4 nyelven",
+      "liveUrl": "https://ngdgabi.github.io/quant-trading-academy/",
+      "githubUrl": "https://github.com/ngdgabi/quant-trading-academy",
+      "quickWinRank": 0,
+      "personas": [
+        "ai-engineer",
+        "researcher"
+      ]
+    },
+    {
+      "sku": "K1-25",
+      "category": "K1",
+      "categoryName": "AI/ML es Adattudomanyi Kurzusok",
+      "name": "AI Builder Pro Path — Gamified Zero-to-Pro Academy",
+      "languages": [
+        "HU",
+        "EN"
+      ],
+      "platform": "Interaktiv Web Akadémia + Gamifikalt Kuldetesek",
+      "status": "LIVE",
+      "portal": "academy.ngdatlas.com",
+      "model": "Freemium / Csaladi & Pro Csomag",
+      "priceHuf": "14900 Ft",
+      "priceIntl": "$39",
+      "notes": "Father-Son & Triad AI epitesi utvonal, jatekos haladas",
+      "liveUrl": "https://ngdgabi.github.io/ai-builder-pro-path/",
+      "githubUrl": "https://github.com/ngdgabi/ai-builder-pro-path",
+      "quickWinRank": 0,
+      "personas": [
+        "ai-engineer",
+        "researcher"
+      ]
+    },
+    {
+      "sku": "K1-26",
+      "category": "K1",
+      "categoryName": "AI/ML es Adattudomanyi Kurzusok",
+      "name": "T3 Code Mastery Studio (v0.1.14)",
+      "languages": [
+        "HU",
+        "EN",
+        "ZH"
+      ],
+      "platform": "Trilingvalis Web Studio + Interaktiv Laborok + t3.json Epito",
+      "status": "LIVE",
+      "portal": "academy.ngdatlas.com",
+      "model": "Ingyenes Lead Magnet + Pro Labor",
+      "priceHuf": "0 Ft / 9900 Ft",
+      "priceIntl": "$0 / $25",
+      "notes": "Interaktiv T3 Code utmutato es konfiguration-builder",
+      "liveUrl": "https://ngdgabi.github.io/t3-code-mastery/",
+      "githubUrl": "https://github.com/ngdgabi/t3-code-mastery",
+      "quickWinRank": 0,
+      "personas": [
+        "ai-engineer",
+        "researcher"
+      ]
+    },
+    {
+      "sku": "K1-27",
+      "category": "K1",
+      "categoryName": "AI/ML es Adattudomanyi Kurzusok",
+      "name": "Multi-Agent Orchestrator Engine",
+      "languages": [
+        "HU",
+        "EN"
+      ],
+      "platform": "Agentic CLI / Multi-Model Orchestration Keretrendszer",
+      "status": "BETA",
+      "portal": "apps.ngdatlas.com",
+      "model": "Pro Builder / Csapat Licenc",
+      "priceHuf": "24900 Ft",
+      "priceIntl": "$59",
+      "notes": "Tobbmodellu autonom agens koordinacios motor",
+      "liveUrl": "",
+      "githubUrl": "https://github.com/ngdgabi/multi-agent-orchestrator",
+      "quickWinRank": 0,
+      "personas": [
+        "ai-engineer",
+        "researcher"
+      ]
+    },
+    {
+      "sku": "K2-01",
+      "category": "K2",
+      "categoryName": "Felsooktatasi es HR Tananyagok",
+      "name": "PROMPT Learning Planner (4-nyelvu app)",
+      "languages": [
+        "HU",
+        "EN",
+        "ZH",
+        "DE"
+      ],
+      "platform": "Webalkalmazas + Specifikacio",
+      "status": "READY",
+      "portal": "academy.ngdatlas.com",
+      "model": "Freemium + Pro elofizetes",
+      "priceHuf": "1990 Ft/ho",
+      "priceIntl": "$4.99/ho / $29/ev",
+      "notes": "Onszabalyozott szotanulasi app (4 nyelv)",
+      "liveUrl": "",
+      "githubUrl": "",
+      "quickWinRank": 0,
+      "personas": [
+        "educator",
+        "hr-kkv"
+      ]
+    },
+    {
+      "sku": "K2-02",
+      "category": "K2",
+      "categoryName": "Felsooktatasi es HR Tananyagok",
+      "name": "HRC MA Tananyagcsomag + HRRC Kina-biztos Portal",
+      "languages": [
+        "EN",
+        "ZH"
+      ],
+      "platform": "Statikus Portal + Moodle-XML/GIFT/XLSX/PDF",
+      "status": "READY",
+      "portal": "academy.ngdatlas.com",
+      "model": "B2E White-Label Portal + Licenc",
+      "priceHuf": "600e-1800e Ft B2E",
+      "priceIntl": "$2500+ B2E",
+      "notes": "SZTE IP-tisztazas szukseges eladas elott; 0-script motor tiszta",
+      "liveUrl": "",
+      "githubUrl": "",
+      "quickWinRank": 0,
+      "personas": [
+        "educator",
+        "hr-kkv"
+      ]
+    },
+    {
+      "sku": "K2-03",
+      "category": "K2",
+      "categoryName": "Felsooktatasi es HR Tananyagok",
+      "name": "Kutasmodszertani Webkurzus & Temavalaszto Muhely",
+      "languages": [
+        "HU",
+        "EN",
+        "ZH"
+      ],
+      "platform": "Web App (:8772 + GitHub Pages) + 10 PPTX + Forms + ZIP",
+      "status": "LIVE",
+      "portal": "academy.ngdatlas.com",
+      "model": "Oktatoi csomag / Intezmenyi licenc",
+      "priceHuf": "14900-24900 Ft",
+      "priceIntl": "€39-€69",
+      "notes": "PTE KPVK 3-nyelvu (HU/EN/ZH) temavalaszto muhely 100 onellenorzo kerdessel — live :8772 + GitHub Pages",
+      "liveUrl": "https://ngdgabi.github.io/kpvk-research-methods/topic-studio/",
+      "githubUrl": "https://github.com/ngdgabi/kpvk-research-methods",
+      "quickWinRank": 0,
+      "personas": [
+        "educator",
+        "hr-kkv"
+      ]
+    },
+    {
+      "sku": "K2-04",
+      "category": "K2",
+      "categoryName": "Felsooktatasi es HR Tananyagok",
+      "name": "MI es Gazdasagi Novekedes Egyetemi Tananyag",
+      "languages": [
+        "HU"
+      ],
+      "platform": "DOCX + PDF + PPTX + HTML kiserlet",
+      "status": "READY",
+      "portal": "academy.ngdatlas.com",
+      "model": "Oktatoi Plug-and-Play csomag",
+      "priceHuf": "9900-14900 Ft",
+      "priceIntl": "€29",
+      "notes": "6 fajlos kulcsrakesz csomag ber-kiserlettel",
+      "liveUrl": "",
+      "githubUrl": "",
+      "quickWinRank": 0,
+      "personas": [
+        "educator",
+        "hr-kkv"
+      ]
+    },
+    {
+      "sku": "K2-05",
+      "category": "K2",
+      "categoryName": "Felsooktatasi es HR Tananyagok",
+      "name": "Munkaeropiaci Ismeretek & HR-Tanacsadas Csomag",
+      "languages": [
+        "HU",
+        "EN"
+      ],
+      "platform": "PPTX + PDF + Esettanulmanyok",
+      "status": "READY",
+      "portal": "academy.ngdatlas.com",
+      "model": "Oktatoi / HR kepzesi csomag",
+      "priceHuf": "14900-29900 Ft",
+      "priceIntl": "€39-€79",
+      "notes": "6 reszes diasor + 4+1 angol HR sorozat",
+      "liveUrl": "",
+      "githubUrl": "",
+      "quickWinRank": 0,
+      "personas": [
+        "educator",
+        "hr-kkv"
+      ]
+    },
+    {
+      "sku": "K2-06",
+      "category": "K2",
+      "categoryName": "Felsooktatasi es HR Tananyagok",
+      "name": "Generativ MI az Oktatasban (50 pelda)",
+      "languages": [
+        "HU",
+        "EN"
+      ],
+      "platform": "DOCX/PDF + 50 tantermi pelda",
+      "status": "READY",
+      "portal": "academy.ngdatlas.com",
+      "model": "Lead Magnet / Low-ticket e-konyv",
+      "priceHuf": "4900-9900 Ft",
+      "priceIntl": "€15",
+      "notes": "Eredeti forras citaciojanak ellenorzese",
+      "liveUrl": "",
+      "githubUrl": "",
+      "quickWinRank": 0,
+      "personas": [
+        "educator",
+        "hr-kkv"
+      ]
+    },
+    {
+      "sku": "K2-07",
+      "category": "K2",
+      "categoryName": "Felsooktatasi es HR Tananyagok",
+      "name": "Szentimentelemzes Apify-jal Utmutato",
+      "languages": [
+        "HU"
+      ],
+      "platform": "PDF/DOCX modszertani protokoll",
+      "status": "READY",
+      "portal": "academy.ngdatlas.com",
+      "model": "Lead Magnet / Kutatoi csomag resze",
+      "priceHuf": "0-4900 Ft",
+      "priceIntl": "$0-$15",
+      "notes": "4 hetes protokoll ket kodoloval",
+      "liveUrl": "",
+      "githubUrl": "",
+      "quickWinRank": 0,
+      "personas": [
+        "educator",
+        "hr-kkv"
+      ]
+    },
+    {
+      "sku": "K2-08",
+      "category": "K2",
+      "categoryName": "Felsooktatasi es HR Tananyagok",
+      "name": "Online Vizsgaterem 2026 & 600 Kerdeses Szervezettudomanyi Bank",
+      "languages": [
+        "HU"
+      ],
+      "platform": "Webes Vizsgarendszer + 600 kerdes + Oktatoi csomag",
+      "status": "READY",
+      "portal": "academy.ngdatlas.com",
+      "model": "White-Label B2E Vizsgarendszer + Kerdesbank",
+      "priceHuf": "150e-450e Ft B2E",
+      "priceIntl": "€390-€1200 B2E",
+      "notes": "Intezmenyi nev, hallgatoi nevsor es oktatoi email eltavolitasa kotelezo!",
+      "liveUrl": "",
+      "githubUrl": "",
+      "quickWinRank": 0,
+      "personas": [
+        "educator",
+        "hr-kkv"
+      ]
+    },
+    {
+      "sku": "K2-09",
+      "category": "K2",
+      "categoryName": "Felsooktatasi es HR Tananyagok",
+      "name": "墨玉中文 · Mandarin Mastery Studio (HSK 1-6 · 120 ora · Offline)",
+      "languages": [
+        "HU",
+        "EN",
+        "ZH"
+      ],
+      "platform": "Zero-CDN Offline Web Studio (:4188) + HSK 1-6 + Hanzi/Pinyin",
+      "status": "LIVE",
+      "portal": "academy.ngdatlas.com",
+      "model": "Onallo Nyelvi Studio / All-Access",
+      "priceHuf": "14900-19900 Ft",
+      "priceIntl": "$39-$55",
+      "notes": "120 oras onallo HSK 1-6 mandarin nyelvstudio (kieg. mandarin-tananyag 200 ora); live :4188",
+      "liveUrl": "",
+      "githubUrl": "https://github.com/ngdgabi/mandarin-mastery-hsk",
+      "quickWinRank": 0,
+      "personas": [
+        "educator",
+        "hr-kkv"
+      ]
+    },
+    {
+      "sku": "K2-10",
+      "category": "K2",
+      "categoryName": "Felsooktatasi es HR Tananyagok",
+      "name": "Sol & Tinta · Spanyol Nyelvi Studio (DELE A1-C2 · 120 ora · Offline)",
+      "languages": [
+        "HU",
+        "EN",
+        "ES"
+      ],
+      "platform": "Zero-CDN Offline Web Studio (:4192) + DELE A1-C2",
+      "status": "LIVE",
+      "portal": "academy.ngdatlas.com",
+      "model": "Onallo Nyelvi Studio / Polyglot Bundle",
+      "priceHuf": "14900-19900 Ft",
+      "priceIntl": "$39-$55",
+      "notes": "120 oras DELE A1-C2 spanyol studio hibamentes ekezetes iras- es vizsgatrenerrel (:4192)",
+      "liveUrl": "",
+      "githubUrl": "https://github.com/ngdgabi/spanish-mastery-dele",
+      "quickWinRank": 0,
+      "personas": [
+        "educator",
+        "hr-kkv"
+      ]
+    },
+    {
+      "sku": "K2-11",
+      "category": "K2",
+      "categoryName": "Felsooktatasi es HR Tananyagok",
+      "name": "Polyglot Inditopult · 8 Nyelv · 972 Ora · 7159 Nativ Neuralis Hangminta",
+      "languages": [
+        "HU",
+        "EN",
+        "ZH",
+        "DE",
+        "ES",
+        "FR"
+      ],
+      "platform": "Zero-CDN Offline Hub (:4194) + 8 Studio + 288 Modul + 48 Probavizsga + 7159 Audio",
+      "status": "LIVE",
+      "portal": "academy.ngdatlas.com",
+      "model": "Flagship Nyelvi All-Access Csomag",
+      "priceHuf": "39900-59900 Ft",
+      "priceIntl": "$99-$149",
+      "notes": "DE/FR/ES/RU/SR/RO/Lovari/ZH 8 komplett offline studio + Gemini 3.8 Flash TTS parbeszedek (:4194)",
+      "liveUrl": "",
+      "githubUrl": "https://github.com/ngdgabi/polyglot-language-studio",
+      "quickWinRank": 0,
+      "personas": [
+        "educator",
+        "hr-kkv"
+      ]
+    },
+    {
+      "sku": "K2-12",
+      "category": "K2",
+      "categoryName": "Felsooktatasi es HR Tananyagok",
+      "name": "SZTE JGYPK · HRC MA Full-Stack LMS (31 Kurzus · 372 Alkalom · 15500 Kerdes)",
+      "languages": [
+        "HU",
+        "EN",
+        "ZH"
+      ],
+      "platform": "Full-Stack Python/SQLite LMS (:4196) + RBAC + Neptun Export",
+      "status": "LIVE",
+      "portal": "academy.ngdatlas.com",
+      "model": "B2E White-Label Egyetemi LMS Licenc",
+      "priceHuf": "800e-2200e Ft B2E",
+      "priceIntl": "€2500-€6000 B2E",
+      "notes": "Intezmenyi arculat altalanositasa szukseges B2E eladashoz; 3-nyelvu UI (HU/EN/ZH) + 15500 kerdes + 372 alkalom (:4196)",
+      "liveUrl": "",
+      "githubUrl": "https://github.com/ngdgabi/szte-hrc-lms",
+      "quickWinRank": 0,
+      "personas": [
+        "educator",
+        "hr-kkv"
+      ]
+    },
+    {
+      "sku": "K2-13",
+      "category": "K2",
+      "categoryName": "Felsooktatasi es HR Tananyagok",
+      "name": "PTE KPVK · Environmental Education & Sustainability MA LMS (16 Kurzus · 8000 Kerdes)",
+      "languages": [
+        "HU",
+        "EN",
+        "ZH"
+      ],
+      "platform": "Full-Stack Python/SQLite LMS (:4198) + 192 Alkalom + 48 Eset + 8000 Kerdes",
+      "status": "LIVE",
+      "portal": "academy.ngdatlas.com",
+      "model": "B2E White-Label Egyetemi LMS Licenc",
+      "priceHuf": "650e-1800e Ft B2E",
+      "priceIntl": "€1900-€4900 B2E",
+      "notes": "Intezmenyi nev altalanositasa szukseges B2E eladashoz; 3-nyelvu UI (HU/EN/ZH) + 90 kredit MA LMS (:4198)",
+      "liveUrl": "",
+      "githubUrl": "https://github.com/ngdgabi/pte-ees-lms",
+      "quickWinRank": 0,
+      "personas": [
+        "educator",
+        "hr-kkv"
+      ]
+    },
+    {
+      "sku": "K2-14",
+      "category": "K2",
+      "categoryName": "Felsooktatasi es HR Tananyagok",
+      "name": "Philosophy Bible Academy — Atfogo Filozofiai Szigorlat (16 Fej. · 56 Konyv · 14 Labor)",
+      "languages": [
+        "HU",
+        "EN",
+        "ZH"
+      ],
+      "platform": "Zero-Dep HTML/JS (GitHub Pages + Local :4208) + 56 Konyv + 24 Tetel + 30 Kviz",
+      "status": "LIVE",
+      "portal": "academy.ngdatlas.com",
+      "model": "All-Access / Egyetemi Szigorlati Kurzus (GitHub Pages LIVE)",
+      "priceHuf": "12900-18900 Ft",
+      "priceIntl": "$35-$49",
+      "notes": "Oxford/Stanford/ELTE kanon + 14 interaktiv gondolatkiserlet & logikai labor — GitHub Pages LIVE!",
+      "liveUrl": "https://ngdgabi.github.io/philosophy-bible-academy/",
+      "githubUrl": "https://github.com/ngdgabi/philosophy-bible-academy",
+      "quickWinRank": 0,
+      "personas": [
+        "educator",
+        "hr-kkv"
+      ]
+    },
+    {
+      "sku": "K2-15",
+      "category": "K2",
+      "categoryName": "Felsooktatasi es HR Tananyagok",
+      "name": "Kritikai Ludikus Ontologia Akademia — A jatek filozofiai rehabilitacioja (Tajti Andrea PTE PhD 2026)",
+      "languages": [
+        "HU",
+        "EN",
+        "ZH"
+      ],
+      "platform": "Zero-Dep HTML/JS (GitHub Pages + Local :4210) + 10 Fej. + 10 Labor + 10 Tezis",
+      "status": "LIVE",
+      "portal": "research.ngdatlas.com",
+      "model": "Open Science / Akademiai Interaktiv Monografia (GitHub Pages LIVE)",
+      "priceHuf": "0-9900 Ft",
+      "priceIntl": "$0-$29",
+      "notes": "Tajti Andrea (PTE BTK 2026, temav. Prof. Dr. Bus Imre) teljes doktori ertekezes + 10 ludikus labor — GitHub Pages LIVE!",
+      "liveUrl": "https://ngdgabi.github.io/ludic-philosophy-academy/",
+      "githubUrl": "https://github.com/ngdgabi/ludic-philosophy-academy",
+      "quickWinRank": 0,
+      "personas": [
+        "educator",
+        "hr-kkv"
+      ]
+    },
+    {
+      "sku": "K2-16",
+      "category": "K2",
+      "categoryName": "Felsooktatasi es HR Tananyagok",
+      "name": "Heidegger Filozofiai Akademia — Sein und Zeit & Was heisst Denken? (HU/EN/ZH/DE)",
+      "languages": [
+        "HU",
+        "EN",
+        "ZH",
+        "DE"
+      ],
+      "platform": "Zero-Dep HTML/JS (GitHub Pages + Local :4212) + 10 Fej. + 8 Labor + 36 Nemet Fogalom + 24 Kviz",
+      "status": "LIVE",
+      "portal": "academy.ngdatlas.com",
+      "model": "All-Access / Egyetemi Filozofiai Szigorlat (GitHub Pages LIVE)",
+      "priceHuf": "12900-18900 Ft",
+      "priceIntl": "$35-$49",
+      "notes": "4-nyelvu (HU/EN/ZH/DE) Heidegger szintezis (Sein und Zeit + Rentsch + Was heisst Denken? + Steiner), eredeti nemet szakkifejezesekkel — GitHub Pages LIVE!",
+      "liveUrl": "https://ngdgabi.github.io/heidegger-philosophy-academy/",
+      "githubUrl": "https://github.com/ngdgabi/heidegger-philosophy-academy",
+      "quickWinRank": 0,
+      "personas": [
+        "educator",
+        "hr-kkv"
+      ]
+    },
+    {
+      "sku": "K2-17",
+      "category": "K2",
+      "categoryName": "Felsooktatasi es HR Tananyagok",
+      "name": "Kritikai Gondolkodas & Tudomanyos Kutatas Akademia — Ewing & Gruwell (2nd Ed.)",
+      "languages": [
+        "HU",
+        "EN",
+        "ZH"
+      ],
+      "platform": "Zero-Dep HTML/JS (GitHub Pages + Local :4214) + 12 Fej. + 10 Labor + 28 Fogalom + 24 Kviz",
+      "status": "LIVE",
+      "portal": "academy.ngdatlas.com",
+      "model": "Open Science / Egyetemi Kutatasmodszertan (CC BY-SA 4.0 · GitHub Pages LIVE)",
+      "priceHuf": "0-12900 Ft",
+      "priceIntl": "$0-$35",
+      "notes": "Ewing & Gruwell (2nd Ed., CC BY-SA 4.0) teljes interaktiv tananyag: Fast/Slow, 7 fallacy, Standard Form, BEAM, Boolean, SIFT, Citations & Copyright — GitHub Pages LIVE!",
+      "liveUrl": "https://ngdgabi.github.io/critical-thinking-academy/",
+      "githubUrl": "https://github.com/ngdgabi/critical-thinking-academy",
+      "quickWinRank": 0,
+      "personas": [
+        "educator",
+        "hr-kkv"
+      ]
+    },
+    {
+      "sku": "K2-18",
+      "category": "K2",
+      "categoryName": "Felsooktatasi es HR Tananyagok",
+      "name": "Tarsadalomkutatas Akademia v2.0 — Earl Babbie: The Basics of Social Research (4th Ed.)",
+      "languages": [
+        "HU",
+        "EN",
+        "ZH"
+      ],
+      "platform": "Zero-Dep HTML/JS (GitHub Pages + Local :4216) + 15 Fej. + 6 Animalt Videolecke + 8 SVG Abra + 30 Pelda + 28 Fogalomtar + 4 Labor",
+      "status": "LIVE",
+      "portal": "academy.ngdatlas.com",
+      "model": "All-Access / Egyetemi Kutatasmodszertan (GitHub Pages LIVE)",
+      "priceHuf": "12900-18900 Ft",
+      "priceIntl": "$35-$49",
+      "notes": "v2.0: 6 animalt 1 perces magyarazo video, 8 SVG fogalmi abra, 30 gyakorlati pelda, 28 fogalmas HU/EN/ZH szotar, pontos alfejezet-ugras es okostelefon UX — LIVE!",
+      "liveUrl": "https://ngdgabi.github.io/social-research-academy/",
+      "githubUrl": "https://github.com/ngdgabi/social-research-academy",
+      "quickWinRank": 0,
+      "personas": [
+        "educator",
+        "hr-kkv"
+      ]
+    },
+    {
+      "sku": "K2-19",
+      "category": "K2",
+      "categoryName": "Felsooktatasi es HR Tananyagok",
+      "name": "Fenntarthatosagi Kutatas Akademia v2.0 — Fahy & Rau: Methods of Sustainability Research (SAGE 2013)",
+      "languages": [
+        "HU",
+        "EN",
+        "ZH"
+      ],
+      "platform": "Zero-Dep HTML/JS (GitHub Pages + Local :4218) + 10 Fej. + 6 Animalt Videolecke + 8 SVG Abra + 20 Pelda + 24 Fogalomtar + 4 Labor",
+      "status": "LIVE",
+      "portal": "academy.ngdatlas.com",
+      "model": "All-Access / Egyetemi Fenntarthatosagi Modszertan (GitHub Pages LIVE)",
+      "priceHuf": "12900-18900 Ft",
+      "priceIntl": "$35-$49",
+      "notes": "v2.0: 6 animalt 1 perces video, 8 SVG abra (Arnstein/HPI/MEFA/HANPP/GIS/Eletesemeny), 20 pelda, 24 fogalmas HU/EN/ZH szotar es mobil UX — LIVE!",
+      "liveUrl": "https://ngdgabi.github.io/sustainability-research-academy/",
+      "githubUrl": "https://github.com/ngdgabi/sustainability-research-academy",
+      "quickWinRank": 0,
+      "personas": [
+        "educator",
+        "hr-kkv"
+      ]
+    },
+    {
+      "sku": "K2-20",
+      "category": "K2",
+      "categoryName": "Felsooktatasi es HR Tananyagok",
+      "name": "Biztonsagos munka — Interaktiv Munkavedelmi E-Oktatas (8+11 Modul · Tanusitvany · HR-Fogado)",
+      "languages": [
+        "HU"
+      ],
+      "platform": "Offline HTML (:8774) + Google Apps Script HR-Fogado + PDF/DOCX Tananyag & HR Utmutato",
+      "status": "LIVE",
+      "portal": "academy.ngdatlas.com",
+      "model": "White-Label B2B Vallalati E-Oktatasi Licenc",
+      "priceHuf": "99000-290000 Ft B2B",
+      "priceIntl": "€290-€790 B2B",
+      "notes": "8 kozos + 11 szakmai munkavedelmi modul, zarovizsga, automatikus tanusitvany-kiallitas es HR-felulet (:8774 + GitHub repo)",
+      "liveUrl": "",
+      "githubUrl": "https://github.com/ngdgabi/munkavedelmi-eoktatas",
+      "quickWinRank": 0,
+      "personas": [
+        "educator",
+        "hr-kkv"
+      ]
+    },
+    {
+      "sku": "K2-21",
+      "category": "K2",
+      "categoryName": "Felsooktatasi es HR Tananyagok",
+      "name": "Munkajog — Teljes Interaktiv Kurzuscsomag (+ 10 Iratminta & Anki)",
+      "languages": [
+        "HU"
+      ],
+      "platform": "3.9 MB Offline HTML (:8776/munkajog/) + 10 DOCX Iratminta + Anki Fogalomkartyak",
+      "status": "LIVE",
+      "portal": "academy.ngdatlas.com",
+      "model": "Egyetemi / HR Szakmai Kurzuscsomag",
+      "priceHuf": "12900-19900 Ft",
+      "priceIntl": "$35-$55",
+      "notes": "Interaktiv munkajogi tananyag 10 szerkesztheto iratmintaval (munkaszerzodes, hibrid megallapodas, berelemzes, baleseti tenylap) (:8776)",
+      "liveUrl": "",
+      "githubUrl": "https://github.com/ngdgabi/hrc-interaktiv-kurzusok",
+      "quickWinRank": 0,
+      "personas": [
+        "educator",
+        "hr-kkv"
+      ]
+    },
+    {
+      "sku": "K2-22",
+      "category": "K2",
+      "categoryName": "Felsooktatasi es HR Tananyagok",
+      "name": "Felnottkepzesi ismeretek — Teljes Interaktiv Kurzus (+ Hatasmeres Excel & 48 Anki)",
+      "languages": [
+        "HU"
+      ],
+      "platform": "5.6 MB Offline HTML (:8776/felnottkepzes/) + PDF/DOCX Kezikonyv & Munkafuzet + Excel + 48 Anki",
+      "status": "LIVE",
+      "portal": "academy.ngdatlas.com",
+      "model": "Egyetemi / Andragogiai & HR Kurzuscsomag",
+      "priceHuf": "12900-19900 Ft",
+      "priceIntl": "$35-$55",
+      "notes": "Komplett felnottkepzesi interaktiv webes kurzus, kezikonyv, munkafuzet, hatasmeresi Excel es 48 Anki kartya (:8776)",
+      "liveUrl": "",
+      "githubUrl": "https://github.com/ngdgabi/hrc-interaktiv-kurzusok",
+      "quickWinRank": 0,
+      "personas": [
+        "educator",
+        "hr-kkv"
+      ]
+    },
+    {
+      "sku": "K2-23",
+      "category": "K2",
+      "categoryName": "Felsooktatasi es HR Tananyagok",
+      "name": "Munkaeropiaci ismeretek — 12 Fejezetes Interaktiv Tananyag (2026 KSH · Vetito Mod · Leitner)",
+      "languages": [
+        "HU"
+      ],
+      "platform": "1.35 MB Offline HTML (:8776/munkaeropiac/) + Eloadoi Vetito Mod + Leitner Kartyak + PDF/DOCX Segedlet",
+      "status": "LIVE",
+      "portal": "academy.ngdatlas.com",
+      "model": "Egyetemi / HR Kurzuscsomag",
+      "priceHuf": "11900-16900 Ft",
+      "priceIntl": "$29-$45",
+      "notes": "2026-os KSH-adatokkal frissitett 12 fejezetes munkaeropiaci interaktiv tananyag, kalkulatorok es eloadoi vetito mod (:8776)",
+      "liveUrl": "",
+      "githubUrl": "https://github.com/ngdgabi/hrc-interaktiv-kurzusok",
+      "quickWinRank": 0,
+      "personas": [
+        "educator",
+        "hr-kkv"
+      ]
+    },
+    {
+      "sku": "K2-24",
+      "category": "K2",
+      "categoryName": "Felsooktatasi es HR Tananyagok",
+      "name": "Uzleti etika — Interaktiv Tananyag & Oktatoi Vizsgarendszer",
+      "languages": [
+        "HU"
+      ],
+      "platform": "1.1 MB Offline HTML (:8776/uzleti-etika/) + PDF/DOCX Hallgatoi Segedlet + Oktatoi Vizsgacsomag",
+      "status": "LIVE",
+      "portal": "academy.ngdatlas.com",
+      "model": "Egyetemi / B2E Kurzus- es Vizsgacsomag",
+      "priceHuf": "11900-16900 Ft",
+      "priceIntl": "$29-$45",
+      "notes": "Interaktiv uzleti etika hallgatoi tananyag megoldokulccsal es kulon oktatoi vizsgarendszerrel (:8776)",
+      "liveUrl": "",
+      "githubUrl": "https://github.com/ngdgabi/hrc-interaktiv-kurzusok",
+      "quickWinRank": 0,
+      "personas": [
+        "educator",
+        "hr-kkv"
+      ]
+    },
+    {
+      "sku": "K2-25",
+      "category": "K2",
+      "categoryName": "Felsooktatasi es HR Tananyagok",
+      "name": "Uzleti tervezes — Interaktiv Tananyag & Penzugyi Modell Sablon",
+      "languages": [
+        "HU"
+      ],
+      "platform": "Offline HTML (:8776/uzleti-tervezes/) + Penzugyi Modell Excel + Uzleti Terv DOCX + Oktatoi Vizsga",
+      "status": "LIVE",
+      "portal": "academy.ngdatlas.com",
+      "model": "Egyetemi / Vallalkozoi Kurzuscsomag",
+      "priceHuf": "12900-19900 Ft",
+      "priceIntl": "$35-$55",
+      "notes": "Interaktiv uzleti tervezes tananyag Excel penzugyi modellel, uzleti terv sablonnal es oktatoi vizsgacsomaggal (:8776)",
+      "liveUrl": "",
+      "githubUrl": "https://github.com/ngdgabi/hrc-interaktiv-kurzusok",
+      "quickWinRank": 0,
+      "personas": [
+        "educator",
+        "hr-kkv"
+      ]
+    },
+    {
+      "sku": "K2-26",
+      "category": "K2",
+      "categoryName": "Felsooktatasi es HR Tananyagok",
+      "name": "Kozgazdasagtani ismeretek — Interaktiv Tananyag & Oktatoi Vizsgarendszer",
+      "languages": [
+        "HU"
+      ],
+      "platform": "Offline HTML (:8776/kozgazdasagtan/) + PDF/DOCX Hallgatoi Segedlet + Megoldokulcs + Oktatoi Vizsga",
+      "status": "LIVE",
+      "portal": "academy.ngdatlas.com",
+      "model": "Egyetemi / B2E Kurzuscsomag",
+      "priceHuf": "11900-16900 Ft",
+      "priceIntl": "$29-$45",
+      "notes": "Interaktiv kozgazdasagtani hallgatoi tananyag nyomtathato segedlettel es kulon oktatoi vizsgarendszerrel (:8776)",
+      "liveUrl": "",
+      "githubUrl": "https://github.com/ngdgabi/hrc-interaktiv-kurzusok",
+      "quickWinRank": 0,
+      "personas": [
+        "educator",
+        "hr-kkv"
+      ]
+    },
+    {
+      "sku": "K2-27",
+      "category": "K2",
+      "categoryName": "Felsooktatasi es HR Tananyagok",
+      "name": "Machiavelli Masterclass (5-Nyelvu Interaktiv Kurzus)",
+      "languages": [
+        "HU",
+        "EN",
+        "ZH",
+        "DE",
+        "IT"
+      ],
+      "platform": "5-nyelvu Interaktiv Web Kurzus + Etikai Dontesi Labor",
+      "status": "READY",
+      "portal": "academy.ngdatlas.com",
+      "model": "Premium Vezetoi & Filozofiai Kurzus",
+      "priceHuf": "18900 Ft",
+      "priceIntl": "$49",
+      "notes": "Tiz eletdimenzio, hatalom- es donteselmeleti szimulator 5 nyelven",
+      "liveUrl": "",
+      "githubUrl": "https://github.com/ngdgabi/machiavelli-masterclass",
+      "quickWinRank": 0,
+      "personas": [
+        "educator",
+        "hr-kkv"
+      ]
+    },
+    {
+      "sku": "K2-28",
+      "category": "K2",
+      "categoryName": "Felsooktatasi es HR Tananyagok",
+      "name": "CNPROOF — China-Proof Teaching Materials & Offline Checker",
+      "languages": [
+        "HU",
+        "EN",
+        "ZH"
+      ],
+      "platform": "Eles Web Portal (cnproof.com) + Offline CLI/Web Checker + PDF/DOCX",
+      "status": "LIVE",
+      "portal": "cnproof.com",
+      "model": "Freemium Utmutato + Fizetos Pro / Intezmenyi Hozzaferes",
+      "priceHuf": "19900 Ft / B2E",
+      "priceIntl": "$49 / B2E",
+      "notes": "Eles domain: https://cnproof.com/ — 3 nyelvu Kina-biztos oktatasi utmutato es ellenorzo",
+      "liveUrl": "https://cnproof.com/",
+      "githubUrl": "https://github.com/ngdgabi/china-proof-materials",
+      "quickWinRank": 0,
+      "personas": [
+        "educator",
+        "hr-kkv"
+      ]
+    },
+    {
+      "sku": "K2-29",
+      "category": "K2",
+      "categoryName": "Felsooktatasi es HR Tananyagok",
+      "name": "Fiatalok az Emberi Jogokert Magyarorszag 2026 — Pilot E-Learning",
+      "languages": [
+        "HU"
+      ],
+      "platform": "Interaktiv E-Learning + Nyomtathato Oktatocsomag",
+      "status": "LIVE",
+      "portal": "academy.ngdatlas.com",
+      "model": "Tarsadalmi / Kozcelu Open-Access Pilot",
+      "priceHuf": "0 Ft (Open Access)",
+      "priceIntl": "$0 (Open Access)",
+      "notes": "Ifjusagi emberi jogi tananyag interaktiv feladatokkal",
+      "liveUrl": "https://ngdgabi.github.io/fiatalok-emberi-jogok-2026/",
+      "githubUrl": "https://github.com/ngdgabi/fiatalok-emberi-jogok-2026",
+      "quickWinRank": 0,
+      "personas": [
+        "educator",
+        "hr-kkv"
+      ]
+    },
+    {
+      "sku": "K2-30",
+      "category": "K2",
+      "categoryName": "Felsooktatasi es HR Tananyagok",
+      "name": "HRM Berkiegeszites Magyarorszag (MSc 1. evfolyam Kurzus)",
+      "languages": [
+        "HU",
+        "EN"
+      ],
+      "platform": "Ketnyelvu Egyetemi Interaktiv Web Kurzus",
+      "status": "LIVE",
+      "portal": "academy.ngdatlas.com",
+      "model": "Egyetemi LMS / HR Ceges Licenc",
+      "priceHuf": "14900 Ft / B2E",
+      "priceIntl": "$39 / B2E",
+      "notes": "Feher, szurke es fekete juttatasi rendszerek MSc HR elemzese",
+      "liveUrl": "https://ngdgabi.github.io/hrm-berkiegeszites-magyarorszag/",
+      "githubUrl": "https://github.com/ngdgabi/hrm-berkiegeszites-magyarorszag",
+      "quickWinRank": 0,
+      "personas": [
+        "educator",
+        "hr-kkv"
+      ]
+    },
+    {
+      "sku": "K2-31",
+      "category": "K2",
+      "categoryName": "Felsooktatasi es HR Tananyagok",
+      "name": "ELTE & ELTE BTK Open Access Publikacios Partnerseg & EISZ Portal",
+      "languages": [
+        "HU",
+        "EN"
+      ],
+      "platform": "Interaktiv Web Utmutato + BPC/APC Kalkulator + Teljes Dokumentacio",
+      "status": "LIVE",
+      "portal": "research.ngdatlas.com",
+      "model": "Akademiai Open-Access Referencia",
+      "priceHuf": "0 Ft (Open Access)",
+      "priceIntl": "$0 (Open Access)",
+      "notes": "EISZ Read & Publish szerzodesek es kiadoi feltetelek attekintese",
+      "liveUrl": "https://ngdgabi.github.io/elte-btk-open-access/",
+      "githubUrl": "https://github.com/ngdgabi/elte-btk-open-access",
+      "quickWinRank": 0,
+      "personas": [
+        "educator",
+        "hr-kkv"
+      ]
+    },
+    {
+      "sku": "K2-32",
+      "category": "K2",
+      "categoryName": "Felsooktatasi es HR Tananyagok",
+      "name": "EIT STEM Talent 2026 Program Csomag",
+      "languages": [
+        "HU",
+        "EN"
+      ],
+      "platform": "Oktatasi & Tehetseggondozasi Keretrendszer",
+      "status": "READY",
+      "portal": "academy.ngdatlas.com",
+      "model": "Intezmenyi / EU Projekt Licenc",
+      "priceHuf": "Intezmenyi",
+      "priceIntl": "B2E / Grant",
+      "notes": "Europai STEM tehetseggondozasi programanyag",
+      "liveUrl": "",
+      "githubUrl": "https://github.com/ngdgabi/eit-stem-talent-2026",
+      "quickWinRank": 0,
+      "personas": [
+        "educator",
+        "hr-kkv"
+      ]
+    },
+    {
+      "sku": "K2-33",
+      "category": "K2",
+      "categoryName": "Felsooktatasi es HR Tananyagok",
+      "name": "Galt Lab — Rand-Inspired Technology & Bitcoin Scenario Lab",
+      "languages": [
+        "HU",
+        "EN"
+      ],
+      "platform": "Offline Ketnyelvu Interaktiv Szcenario Labor",
+      "status": "READY",
+      "portal": "academy.ngdatlas.com",
+      "model": "Premium Essze-Labor / All-Access",
+      "priceHuf": "9900 Ft",
+      "priceIntl": "$25",
+      "notes": "Bitcoin 2008-tol felteteles jovokepig tarto technologiai szcenario-szimulator",
+      "liveUrl": "",
+      "githubUrl": "https://github.com/ngdgabi/galt-lab",
+      "quickWinRank": 0,
+      "personas": [
+        "educator",
+        "hr-kkv"
+      ]
+    },
+    {
+      "sku": "K3-01",
+      "category": "K3",
+      "categoryName": "Nativ Apple Jatekok es Appok",
+      "name": "NGD Retro Overdrive Anthology (5-Game Bundle)",
+      "languages": [
+        "HU",
+        "EN"
+      ],
+      "platform": "macOS/iOS/iPadOS App Bundle + Web",
+      "status": "LIVE",
+      "portal": "games.ngdatlas.com",
+      "model": "App Store Bundle (Universal Purchase)",
+      "priceHuf": "5990 Ft",
+      "priceIntl": "$14.99",
+      "notes": "QUICK WIN #4; 5 jatek 35% kedvezmennyel",
+      "liveUrl": "https://ngdgabi.github.io/star-viper/",
+      "githubUrl": "https://github.com/ngdgabi/star-viper",
+      "quickWinRank": 4,
+      "personas": [
+        "gamer",
+        "apple-user"
+      ]
+    },
+    {
+      "sku": "K3-02",
+      "category": "K3",
+      "categoryName": "Nativ Apple Jatekok es Appok",
+      "name": "Star Viper: Overdrive",
+      "languages": [
+        "HU",
+        "EN"
+      ],
+      "platform": "Nativ Swift/Metal 120Hz (macOS/iOS)",
+      "status": "READY",
+      "portal": "games.ngdatlas.com",
+      "model": "Paid Upfront (App Store)",
+      "priceHuf": "1490-1990 Ft",
+      "priceIntl": "$3.99-$4.99",
+      "notes": "100% eredeti IP; DMG + .pkg kesz",
+      "liveUrl": "",
+      "githubUrl": "https://github.com/ngdgabi/star-viper",
+      "quickWinRank": 0,
+      "personas": [
+        "gamer",
+        "apple-user"
+      ]
+    },
+    {
+      "sku": "K3-03",
+      "category": "K3",
+      "categoryName": "Nativ Apple Jatekok es Appok",
+      "name": "Galaxy Swarm: Overdrive",
+      "languages": [
+        "HU",
+        "EN"
+      ],
+      "platform": "Nativ Swift/Metal 120Hz (Universal)",
+      "status": "READY",
+      "portal": "games.ngdatlas.com",
+      "model": "Paid Upfront (App Store)",
+      "priceHuf": "1490-1990 Ft",
+      "priceIntl": "$3.99-$4.99",
+      "notes": "Universal Purchase + App Review szkript",
+      "liveUrl": "",
+      "githubUrl": "https://github.com/ngdgabi/galaxy-swarm",
+      "quickWinRank": 0,
+      "personas": [
+        "gamer",
+        "apple-user"
+      ]
+    },
+    {
+      "sku": "K3-04",
+      "category": "K3",
+      "categoryName": "Nativ Apple Jatekok es Appok",
+      "name": "Iron Rails: Blue & Gray",
+      "languages": [
+        "HU",
+        "EN"
+      ],
+      "platform": "Nativ Swift/Metal 120Hz (Universal)",
+      "status": "READY",
+      "portal": "games.ngdatlas.com",
+      "model": "Paid Upfront (App Store)",
+      "priceHuf": "1990 Ft",
+      "priceIntl": "$4.99",
+      "notes": "Vasuti strategiai-akcio (Universal v1.0.0)",
+      "liveUrl": "",
+      "githubUrl": "https://github.com/ngdgabi/iron-rails",
+      "quickWinRank": 0,
+      "personas": [
+        "gamer",
+        "apple-user"
+      ]
+    },
+    {
+      "sku": "K3-05",
+      "category": "K3",
+      "categoryName": "Nativ Apple Jatekok es Appok",
+      "name": "Mirage Blade: Hourglass",
+      "languages": [
+        "HU",
+        "EN"
+      ],
+      "platform": "Nativ Swift/Metal 120Hz (Universal)",
+      "status": "READY",
+      "portal": "games.ngdatlas.com",
+      "model": "Paid Upfront (App Store)",
+      "priceHuf": "1990 Ft",
+      "priceIntl": "$4.99",
+      "notes": "6 fejezetes kinematikus platformer",
+      "liveUrl": "",
+      "githubUrl": "https://github.com/ngdgabi/mirage-blade",
+      "quickWinRank": 0,
+      "personas": [
+        "gamer",
+        "apple-user"
+      ]
+    },
+    {
+      "sku": "K3-06",
+      "category": "K3",
+      "categoryName": "Nativ Apple Jatekok es Appok",
+      "name": "Dino Club: Stone Age Feast",
+      "languages": [
+        "HU",
+        "EN"
+      ],
+      "platform": "Nativ Swift/Metal 120Hz (Universal)",
+      "status": "READY",
+      "portal": "games.ngdatlas.com",
+      "model": "Paid Upfront (App Store)",
+      "priceHuf": "1990 Ft",
+      "priceIntl": "$4.99",
+      "notes": "Universal .xcarchive kesz es tesztelve",
+      "liveUrl": "",
+      "githubUrl": "https://github.com/ngdgabi/dino-club",
+      "quickWinRank": 0,
+      "personas": [
+        "gamer",
+        "apple-user"
+      ]
+    },
+    {
+      "sku": "K3-07",
+      "category": "K3",
+      "categoryName": "Nativ Apple Jatekok es Appok",
+      "name": "Tribute to the Beginnings: Age of the First Light",
+      "languages": [
+        "HU",
+        "EN"
+      ],
+      "platform": "Nativ Swift 4X Strategia (macOS/iOS/iPadOS)",
+      "status": "READY",
+      "portal": "games.ngdatlas.com",
+      "model": "Premium Paid Upfront (App Store)",
+      "priceHuf": "3990-4990 Ft",
+      "priceIntl": "$9.99-$12.99",
+      "notes": "Kr.e. 4000-Kr.u. 2050 4X nagystrategia",
+      "liveUrl": "",
+      "githubUrl": "",
+      "quickWinRank": 0,
+      "personas": [
+        "gamer",
+        "apple-user"
+      ]
+    },
+    {
+      "sku": "K3-08",
+      "category": "K3",
+      "categoryName": "Nativ Apple Jatekok es Appok",
+      "name": "Arcana Noctis v3.0 (809 Unique Cinematic & Renaissance Tarot Paintings)",
+      "languages": [
+        "HU",
+        "EN"
+      ],
+      "platform": "macOS/iOS/iPadOS/tvOS + 809 Unique Oil Paintings (373 MB App + 532 MB 10-Deck ZIPs)",
+      "status": "LIVE",
+      "portal": "games.ngdatlas.com",
+      "model": "Freemium + Elofizetes / Lifetime",
+      "priceHuf": "1990 Ft/ho / 11900 Ft/ev",
+      "priceIntl": "$4.99/ho / $29.99/ev / $59.99 LT",
+      "notes": "QUICK WIN #4; 809/809 100%-ban egyedi reneszansz olajfestmeny (Gemini+GPT-2.6+Grok-2.0), 0/326836 par >=95%, 10 letoltheto pakli-ZIP",
+      "liveUrl": "",
+      "githubUrl": "https://github.com/ngdgabi/tarot",
+      "quickWinRank": 4,
+      "personas": [
+        "gamer",
+        "apple-user"
+      ]
+    },
+    {
+      "sku": "K3-09",
+      "category": "K3",
+      "categoryName": "Nativ Apple Jatekok es Appok",
+      "name": "Astraj (Galaxian-stilusu iOS jatek — dev: ngd)",
+      "languages": [
+        "EN"
+      ],
+      "platform": "Nativ iOS (Felho-ugynok)",
+      "status": "BETA",
+      "portal": "games.ngdatlas.com",
+      "model": "Paid Upfront / Retro Bundle bovites",
+      "priceHuf": "1490 Ft",
+      "priceIntl": "$3.99",
+      "notes": "Felho-ugynok (bc-408d9be1) aktualis PR/build allapotanak ellenorzese kell",
+      "liveUrl": "",
+      "githubUrl": "",
+      "quickWinRank": 0,
+      "personas": [
+        "gamer",
+        "apple-user"
+      ]
+    },
+    {
+      "sku": "K3-10",
+      "category": "K3",
+      "categoryName": "Nativ Apple Jatekok es Appok",
+      "name": "Zodiac Atlas — Private macOS Chinese Zodiac Reflection App",
+      "languages": [
+        "HU",
+        "EN",
+        "ZH"
+      ],
+      "platform": "Nativ macOS App (Lokalis Profilok, 7 Eletdimenzio)",
+      "status": "READY",
+      "portal": "games.ngdatlas.com",
+      "model": "Mac App Store / Egyszeri Licenc",
+      "priceHuf": "4990 Ft",
+      "priceIntl": "$12.99",
+      "notes": "Adatvedelem-kozpontu lokalis kinai asztrologiai es onismereti app",
+      "liveUrl": "",
+      "githubUrl": "https://github.com/ngdgabi/zodiac-atlas",
+      "quickWinRank": 0,
+      "personas": [
+        "gamer",
+        "apple-user"
+      ]
+    },
+    {
+      "sku": "K4-01",
+      "category": "K4",
+      "categoryName": "Desktop Produktivitas es AI Eszkozok",
+      "name": "AI NEXUS Command Center",
+      "languages": [
+        "HU",
+        "EN"
+      ],
+      "platform": "macOS Electron (arm64) + 7 MCP",
+      "status": "READY",
+      "portal": "apps.ngdatlas.com",
+      "model": "Direct Licenckulcs + Pro/Team",
+      "priceHuf": "19900-59900 Ft",
+      "priceIntl": "$49 egyeni / $149 Team",
+      "notes": "QUICK WIN #5; Developer ID notarizalas kell",
+      "liveUrl": "",
+      "githubUrl": "https://github.com/ngdgabi/ai-nexus-command-center",
+      "quickWinRank": 5,
+      "personas": [
+        "mac-pro",
+        "ai-engineer"
+      ]
+    },
+    {
+      "sku": "K4-02",
+      "category": "K4",
+      "categoryName": "Desktop Produktivitas es AI Eszkozok",
+      "name": "MacCommander (Orthodox File Manager)",
+      "languages": [
+        "HU",
+        "EN"
+      ],
+      "platform": "macOS Electron (arm64)",
+      "status": "READY",
+      "portal": "apps.ngdatlas.com",
+      "model": "Direct Licenckulcs + Setapp",
+      "priceHuf": "11900 Ft",
+      "priceIntl": "$29 (3 Mac)",
+      "notes": "QUICK WIN #5; SHA-256 dedup + lsof vedelem; Direct DMG",
+      "liveUrl": "",
+      "githubUrl": "https://github.com/ngdgabi/mac-commander",
+      "quickWinRank": 5,
+      "personas": [
+        "mac-pro",
+        "ai-engineer"
+      ]
+    },
+    {
+      "sku": "K4-03",
+      "category": "K4",
+      "categoryName": "Desktop Produktivitas es AI Eszkozok",
+      "name": "OmniVault (Mac+iCloud+Drive Katalogus)",
+      "languages": [
+        "HU",
+        "EN"
+      ],
+      "platform": "macOS Electron (arm64)",
+      "status": "READY",
+      "portal": "apps.ngdatlas.com",
+      "model": "Direct Licenckulcs + Setapp",
+      "priceHuf": "11900 Ft",
+      "priceIntl": "$29 (3 Mac)",
+      "notes": "QUICK WIN #5; 51904 fajl indexelve; dataless-barat",
+      "liveUrl": "",
+      "githubUrl": "https://github.com/ngdgabi/omni-vault",
+      "quickWinRank": 5,
+      "personas": [
+        "mac-pro",
+        "ai-engineer"
+      ]
+    },
+    {
+      "sku": "K4-04",
+      "category": "K4",
+      "categoryName": "Desktop Produktivitas es AI Eszkozok",
+      "name": "CommandDeck (Repo & Agent Dashboard)",
+      "languages": [
+        "HU",
+        "EN"
+      ],
+      "platform": "macOS Electron (arm64)",
+      "status": "READY",
+      "portal": "apps.ngdatlas.com",
+      "model": "Open-Core / Power Suite resze",
+      "priceHuf": "7900-11900 Ft",
+      "priceIntl": "$19-$29",
+      "notes": "Automatikus repo/app/server felderites",
+      "liveUrl": "",
+      "githubUrl": "https://github.com/ngdgabi/command-deck",
+      "quickWinRank": 0,
+      "personas": [
+        "mac-pro",
+        "ai-engineer"
+      ]
+    },
+    {
+      "sku": "K4-05",
+      "category": "K4",
+      "categoryName": "Desktop Produktivitas es AI Eszkozok",
+      "name": "Prompt Atlas Studio",
+      "languages": [
+        "HU",
+        "EN"
+      ],
+      "platform": "Node/Web App",
+      "status": "READY",
+      "portal": "apps.ngdatlas.com",
+      "model": "Bundle bonusz / Pro web app",
+      "priceHuf": "7900 Ft",
+      "priceIntl": "$19",
+      "notes": "K7-01 1000-es promptkonyvtarral osszekotheto",
+      "liveUrl": "",
+      "githubUrl": "",
+      "quickWinRank": 0,
+      "personas": [
+        "mac-pro",
+        "ai-engineer"
+      ]
+    },
+    {
+      "sku": "K4-06",
+      "category": "K4",
+      "categoryName": "Desktop Produktivitas es AI Eszkozok",
+      "name": "Nexus CyberDeck (:4580) — REA + ARTEX + Kali Linux VM + LM Studio Vezerlokozpont & REA Utmutato",
+      "languages": [
+        "HU",
+        "EN"
+      ],
+      "platform": "Node/Web (:4580) + REA/Ghidra/Hopper + prlctl Kali VM + ARTEX + HTML Utmutato",
+      "status": "LIVE",
+      "portal": "apps.ngdatlas.com",
+      "model": "Utmutato Ingyenes -> CyberDeck Pro",
+      "priceHuf": "0 Ft / 14900 Ft",
+      "priceIntl": "$0 / $39",
+      "notes": "Biztonsagi es etikus reverse-engineering disclaimer; REA MCP + Parallels Kali Linux + ARTEX + LM Studio egyben",
+      "liveUrl": "",
+      "githubUrl": "",
+      "quickWinRank": 0,
+      "personas": [
+        "mac-pro",
+        "ai-engineer"
+      ]
+    },
+    {
+      "sku": "K4-07",
+      "category": "K4",
+      "categoryName": "Desktop Produktivitas es AI Eszkozok",
+      "name": "QuantMind x PaperOrchestra Hub & MCP",
+      "languages": [
+        "EN"
+      ],
+      "platform": "Python 3.12 + Streamlit + Electron + 11 MCP",
+      "status": "READY",
+      "portal": "apps.ngdatlas.com",
+      "model": "Open-Source + B2B Kutatoi integracio",
+      "priceHuf": "0 Ft OSS / B2B",
+      "priceIntl": "$0 OSS / B2B",
+      "notes": "Upstream fork licencek tiszteletben tartasa",
+      "liveUrl": "",
+      "githubUrl": "https://github.com/ngdgabi/quantmind-orchestra-hub",
+      "quickWinRank": 0,
+      "personas": [
+        "mac-pro",
+        "ai-engineer"
+      ]
+    },
+    {
+      "sku": "K4-08",
+      "category": "K4",
+      "categoryName": "Desktop Produktivitas es AI Eszkozok",
+      "name": "App Store Compliance Playbook & Memory Atlas Spec",
+      "languages": [
+        "HU",
+        "EN"
+      ],
+      "platform": "Scripts + Markdown + UX Spec",
+      "status": "READY",
+      "portal": "apps.ngdatlas.com",
+      "model": "Fejlesztoi Lead Magnet / Template",
+      "priceHuf": "4900-9900 Ft",
+      "priceIntl": "$15-$29",
+      "notes": "iOS/Play eloszuro v2.5.2 + Memory Atlas terv",
+      "liveUrl": "",
+      "githubUrl": "https://github.com/ngdgabi/app-store-compliance",
+      "quickWinRank": 0,
+      "personas": [
+        "mac-pro",
+        "ai-engineer"
+      ]
+    },
+    {
+      "sku": "K4-09",
+      "category": "K4",
+      "categoryName": "Desktop Produktivitas es AI Eszkozok",
+      "name": "Claude Code & Second Brain (csb) Optimalizacios Skill-Csomag",
+      "languages": [
+        "HU",
+        "EN"
+      ],
+      "platform": "CLAUDE.md + 5 Skill + qmd Wiki Workflow",
+      "status": "READY",
+      "portal": "apps.ngdatlas.com",
+      "model": "Fejlesztoi Sablon / Power Suite resze",
+      "priceHuf": "7900-11900 Ft",
+      "priceIntl": "$19-$29",
+      "notes": "Szemelyes vault-adatok nelkul, tiszta sablonkent publikalhato",
+      "liveUrl": "",
+      "githubUrl": "",
+      "quickWinRank": 0,
+      "personas": [
+        "mac-pro",
+        "ai-engineer"
+      ]
+    },
+    {
+      "sku": "K4-10",
+      "category": "K4",
+      "categoryName": "Desktop Produktivitas es AI Eszkozok",
+      "name": "Lokalis n8n (v2.48.7) + LM Studio Stack & 107+ Minta Workflow Csomag",
+      "languages": [
+        "HU",
+        "EN"
+      ],
+      "platform": "Docker n8n + 110 JSON Workflow + _index.md + Python import",
+      "status": "READY",
+      "portal": "apps.ngdatlas.com",
+      "model": "Local-First Automatizalasi Starter Pack",
+      "priceHuf": "14900-24900 Ft",
+      "priceIntl": "$39-$59",
+      "notes": "~/n8n/secrets/ kizarva; LM Studio modell ID: @8bit; hivatalos sablonok forrasmegjelolese",
+      "liveUrl": "",
+      "githubUrl": "",
+      "quickWinRank": 0,
+      "personas": [
+        "mac-pro",
+        "ai-engineer"
+      ]
+    },
+    {
+      "sku": "K4-11",
+      "category": "K4",
+      "categoryName": "Desktop Produktivitas es AI Eszkozok",
+      "name": "KaliDesk (:4317) — Parallels Kali Linux Grafikus Vezerlo Munkaasztal",
+      "languages": [
+        "HU",
+        "EN"
+      ],
+      "platform": "Express + React + SQLite Web App (:4317) + Kali desk.zip",
+      "status": "LIVE",
+      "portal": "apps.ngdatlas.com",
+      "model": "Power Suite / Etikus Biztonsagi Munkaasztal",
+      "priceHuf": "11900-19900 Ft",
+      "priceIntl": "$29-$49",
+      "notes": "Parallels Kali Linux VM grafikus vezerloasztal (etikus teszteles / oktatasi labor disclaimer kotelezo)",
+      "liveUrl": "",
+      "githubUrl": "",
+      "quickWinRank": 0,
+      "personas": [
+        "mac-pro",
+        "ai-engineer"
+      ]
+    },
+    {
+      "sku": "K4-12",
+      "category": "K4",
+      "categoryName": "Desktop Produktivitas es AI Eszkozok",
+      "name": "FounderOS — Lokalis AI-Native Executive Operating System (Next.js + G-Brain CLI)",
+      "languages": [
+        "HU",
+        "EN"
+      ],
+      "platform": "Next.js 16 + Node 22 + SQLite + G-Brain CLI (:4100)",
+      "status": "LIVE",
+      "portal": "apps.ngdatlas.com",
+      "model": "Open-Source Fork + B2B Vezetoi Telepites",
+      "priceHuf": "0 Ft OSS / 290e B2B",
+      "priceIntl": "$0 OSS / $790 B2B",
+      "notes": "Lokalis Claude/Codex telemetria, Europe/Budapest, G-Brain CLI integracio — live :4100",
+      "liveUrl": "",
+      "githubUrl": "https://github.com/ngdgabi/FounderOS",
+      "quickWinRank": 0,
+      "personas": [
+        "mac-pro",
+        "ai-engineer"
+      ]
+    },
+    {
+      "sku": "K4-13",
+      "category": "K4",
+      "categoryName": "Desktop Produktivitas es AI Eszkozok",
+      "name": "DuoFiler for Mac (maccommander.app) — Termekoldal & 3-Nyelvu Support",
+      "languages": [
+        "HU",
+        "EN",
+        "ZH"
+      ],
+      "platform": "Nativ macOS Fajlkezelo + Termekoldal + Jogi/Support Portal",
+      "status": "LIVE",
+      "portal": "maccommander.app",
+      "model": "Mac App Store + Direkt Licenc",
+      "priceHuf": "9900 Ft",
+      "priceIntl": "$24.99",
+      "notes": "App Store kesz support, adatvedelmi es felhasznaloi kezikonyv 3 nyelven",
+      "liveUrl": "https://ngdgabi.github.io/duofiler-support/",
+      "githubUrl": "https://github.com/ngdgabi/duofiler-support",
+      "quickWinRank": 0,
+      "personas": [
+        "mac-pro",
+        "ai-engineer"
+      ]
+    },
+    {
+      "sku": "K4-14",
+      "category": "K4",
+      "categoryName": "Desktop Produktivitas es AI Eszkozok",
+      "name": "Szamlazz Invoicer — Shared Billing & Szamlazas Motor",
+      "languages": [
+        "HU",
+        "EN"
+      ],
+      "platform": "Backend Invoicing Adapter (Szamlazz.hu / Stripe Integracio)",
+      "status": "BETA",
+      "portal": "apps.ngdatlas.com",
+      "model": "Belso Kereskedelmi Motor / KKV SaaS Kiegeszito",
+      "priceHuf": "9900 Ft/ho (SaaS)",
+      "priceIntl": "$29/mo",
+      "notes": "Kozos magyar szamlazasi modul az osszes fizetos NGD termekhez",
+      "liveUrl": "",
+      "githubUrl": "https://github.com/ngdgabi/szamlazz-invoicer",
+      "quickWinRank": 0,
+      "personas": [
+        "mac-pro",
+        "ai-engineer"
+      ]
+    },
+    {
+      "sku": "K4-15",
+      "category": "K4",
+      "categoryName": "Desktop Produktivitas es AI Eszkozok",
+      "name": "Vagyonter — Szemelyes Vagyon- es Portfoliotervezo App",
+      "languages": [
+        "HU",
+        "EN"
+      ],
+      "platform": "Web / Desktop Penzugyi Dashboard",
+      "status": "BETA",
+      "portal": "apps.ngdatlas.com",
+      "model": "Freemium / Pro Elofizetes",
+      "priceHuf": "3990 Ft/ho",
+      "priceIntl": "$9.99/mo",
+      "notes": "Eszkozallokacio, likviditas es hosszu tavu vagyonmodellezes",
+      "liveUrl": "",
+      "githubUrl": "https://github.com/ngdgabi/vagyonter",
+      "quickWinRank": 0,
+      "personas": [
+        "mac-pro",
+        "ai-engineer"
+      ]
+    },
+    {
+      "sku": "K4-16",
+      "category": "K4",
+      "categoryName": "Desktop Produktivitas es AI Eszkozok",
+      "name": "VisaFreeToChina — Utazasi & Beutazasi Informacios Web App",
+      "languages": [
+        "HU",
+        "EN",
+        "ZH"
+      ],
+      "platform": "Trilingvalis Statikus Webalkalmazas",
+      "status": "READY",
+      "portal": "cnproof.com",
+      "model": "Organikus Forgalomterelo / Affiliate & Pro Utmutato",
+      "priceHuf": "0 Ft / 4900 Ft",
+      "priceIntl": "$0 / $12",
+      "notes": "Vizummentes kinai beutazasi szabalyok es ellenorzolista",
+      "liveUrl": "",
+      "githubUrl": "https://github.com/ngdgabi/visafreetochina",
+      "quickWinRank": 0,
+      "personas": [
+        "mac-pro",
+        "ai-engineer"
+      ]
+    },
+    {
+      "sku": "K4-17",
+      "category": "K4",
+      "categoryName": "Desktop Produktivitas es AI Eszkozok",
+      "name": "NGD Chief of Staff Hub & CLI Adapters",
+      "languages": [
+        "HU",
+        "EN"
+      ],
+      "platform": "CLI + Agentic Munkafolyamat-kozpont",
+      "status": "LIVE",
+      "portal": "apps.ngdatlas.com",
+      "model": "Pro Operator Keretrendszer / Sabloncsomag",
+      "priceHuf": "19900 Ft",
+      "priceIntl": "$49",
+      "notes": "Nyilvanos sablon-architektura (privat kulcsok nelkul)",
+      "liveUrl": "",
+      "githubUrl": "https://github.com/ngdgabi/ngd-chief-of-staff-hub",
+      "quickWinRank": 0,
+      "personas": [
+        "mac-pro",
+        "ai-engineer"
+      ]
+    },
+    {
+      "sku": "K5-01",
+      "category": "K5",
+      "categoryName": "Tudomanyos Szoftverek es Magyar NLP",
+      "name": "ARKHEION Reflexive Engine (v0.3.0)",
+      "languages": [
+        "HU",
+        "EN"
+      ],
+      "platform": "0-dep Node + Docker + Ed25519",
+      "status": "READY",
+      "portal": "research.ngdatlas.com",
+      "model": "Open-Core + Intezmenyi Telepites",
+      "priceHuf": "800e-2500e Ft/proj",
+      "priceIntl": "$2500-$7000/proj",
+      "notes": "Tarszerzoi egyeztetes (Maruzsa Z.); 7 pilot",
+      "liveUrl": "",
+      "githubUrl": "https://github.com/ngdgabi/arkheion-reflexive-engine",
+      "quickWinRank": 0,
+      "personas": [
+        "researcher",
+        "educator"
+      ]
+    },
+    {
+      "sku": "K5-02",
+      "category": "K5",
+      "categoryName": "Tudomanyos Szoftverek es Magyar NLP",
+      "name": "Scholar Atlas (Peer-Audit & SNA Suite)",
+      "languages": [
+        "HU",
+        "EN"
+      ],
+      "platform": "React 19 + Electron + ECharts (Netlify)",
+      "status": "LIVE",
+      "portal": "research.ngdatlas.com",
+      "model": "Demo Ingyenes -> Pay-per-Audit / Intezmenyi",
+      "priceHuf": "9900 Ft/audit / 390e B2E",
+      "priceIntl": "$29/audit / $990 B2E",
+      "notes": "Multi-tenant fajlfeltolto kapu hozzaadasa SaaS-hoz",
+      "liveUrl": "https://scholar-atlas-similis.netlify.app",
+      "githubUrl": "https://github.com/ngdgabi/scholar-atlas",
+      "quickWinRank": 0,
+      "personas": [
+        "researcher",
+        "educator"
+      ]
+    },
+    {
+      "sku": "K5-03",
+      "category": "K5",
+      "categoryName": "Tudomanyos Szoftverek es Magyar NLP",
+      "name": "PerturbLab (v2.0) Szovegperturbator & Labor",
+      "languages": [
+        "HU",
+        "EN"
+      ],
+      "platform": "0-dep Python CLI + Web App",
+      "status": "READY",
+      "portal": "apps.ngdatlas.com",
+      "model": "Akademiai Licenc + B2B Validacios Licenc",
+      "priceHuf": "49000 Ft / 450e-1.5M B2B",
+      "priceIntl": "$149 / $1500+ B2B",
+      "notes": "All Rights Reserved; etikus/kutatasi hasznalati feltetelek",
+      "liveUrl": "",
+      "githubUrl": "https://github.com/ngdgabi/text-perturber",
+      "quickWinRank": 0,
+      "personas": [
+        "researcher",
+        "educator"
+      ]
+    },
+    {
+      "sku": "K5-04",
+      "category": "K5",
+      "categoryName": "Tudomanyos Szoftverek es Magyar NLP",
+      "name": "magyar-stiluslint & hungarian-humanizer",
+      "languages": [
+        "HU"
+      ],
+      "platform": "Python CLI + Skill (bovitheto Docs/Word)",
+      "status": "READY",
+      "portal": "apps.ngdatlas.com",
+      "model": "CLI Open-Source -> Pro Bovitmeny",
+      "priceHuf": "2900 Ft/ho / 24900 Ft/ev",
+      "priceIntl": "€9/ho / €69/ev",
+      "notes": "Kiadok, ujsagirok, kutatok szamara egyedulallo",
+      "liveUrl": "",
+      "githubUrl": "https://github.com/ngdgabi/magyar-stiluslint",
+      "quickWinRank": 0,
+      "personas": [
+        "researcher",
+        "educator"
+      ]
+    },
+    {
+      "sku": "K5-05",
+      "category": "K5",
+      "categoryName": "Tudomanyos Szoftverek es Magyar NLP",
+      "name": "Konfiguralhato FPGA Neuralis Keretrendszer",
+      "languages": [
+        "HU",
+        "EN"
+      ],
+      "platform": "HDL/Python + Mintadolgozat",
+      "status": "BETA",
+      "portal": "research.ngdatlas.com",
+      "model": "Open Science / Egyetemi oktatasi csomag",
+      "priceHuf": "14900 Ft / B2E",
+      "priceIntl": "$39 / B2E",
+      "notes": "Hardveres szimulacios validacio javasolt",
+      "liveUrl": "",
+      "githubUrl": "",
+      "quickWinRank": 0,
+      "personas": [
+        "researcher",
+        "educator"
+      ]
+    },
+    {
+      "sku": "K5-06",
+      "category": "K5",
+      "categoryName": "Tudomanyos Szoftverek es Magyar NLP",
+      "name": "MTMT Manager — 4-Nyelvu Kutatasi & Idezettségi Munkater",
+      "languages": [
+        "HU",
+        "EN",
+        "ZH",
+        "DE"
+      ],
+      "platform": "4-nyelvu Web / Desktop Kutatoi App (MTMT publikacio- & citacio-kezeles)",
+      "status": "READY",
+      "portal": "research.ngdatlas.com",
+      "model": "Kutatoi Pro Licenc / Egyetemi Intezmenyi Csomag",
+      "priceHuf": "14900 Ft/ev / B2E",
+      "priceIntl": "$39/yr / B2E",
+      "notes": "Publikaciok, citacio-felfedezes, beralas es MTMT export 4 nyelven",
+      "liveUrl": "",
+      "githubUrl": "https://github.com/ngdgabi/mtmt-manager",
+      "quickWinRank": 0,
+      "personas": [
+        "researcher",
+        "educator"
+      ]
+    },
+    {
+      "sku": "K5-07",
+      "category": "K5",
+      "categoryName": "Tudomanyos Szoftverek es Magyar NLP",
+      "name": "EuroTenderMap — EU Palyazati & Kozbeszerzesi Elemzo",
+      "languages": [
+        "HU",
+        "EN"
+      ],
+      "platform": "Web Adatvizualizacio & Palyazati Terkep",
+      "status": "BETA",
+      "portal": "research.ngdatlas.com",
+      "model": "B2B / Tanacsadoi Elofizetes",
+      "priceHuf": "29900 Ft/ho",
+      "priceIntl": "$79/mo",
+      "notes": "Europai Unios tenderek es forrasok terbeli elemzese",
+      "liveUrl": "",
+      "githubUrl": "https://github.com/ngdgabi/eurotendermapp",
+      "quickWinRank": 0,
+      "personas": [
+        "researcher",
+        "educator"
+      ]
+    },
+    {
+      "sku": "K6-01",
+      "category": "K6",
+      "categoryName": "Mernoki es CAD/FEM Automatizalas (AEC)",
+      "name": "HazTerv (v1.0-v1.9.3) Csaladihaz-tervezo",
+      "languages": [
+        "HU"
+      ],
+      "platform": "Python + CAD + Eurocode + AxisVM",
+      "status": "BETA",
+      "portal": "aec.ngd.hu",
+      "model": "B2B Tervezoirodai Elofizetes (v2.0)",
+      "priceHuf": "19900 Ft/ho / 189e/ev",
+      "priceIntl": "€49/ho / €490/ev",
+      "notes": "27 nyitott QA-pont lezarasa + kotelezo mernoki disclaimer!",
+      "liveUrl": "",
+      "githubUrl": "https://github.com/ngdgabi/hazterv",
+      "quickWinRank": 0,
+      "personas": [
+        "aec-engineer"
+      ]
+    },
+    {
+      "sku": "K6-02",
+      "category": "K6",
+      "categoryName": "Mernoki es CAD/FEM Automatizalas (AEC)",
+      "name": "AutoCAD 2027 for Mac MCP-Szerver",
+      "languages": [
+        "HU",
+        "EN"
+      ],
+      "platform": "macOS + AutoCAD 2027 + MCP",
+      "status": "READY",
+      "portal": "aec.ngd.hu",
+      "model": "Egyszeri mernoki / irodai licenc",
+      "priceHuf": "29000-49000 Ft",
+      "priceIntl": "€79-€129",
+      "notes": "Dokumentacio + biztonsagos telepitesi utmutato",
+      "liveUrl": "",
+      "githubUrl": "",
+      "quickWinRank": 0,
+      "personas": [
+        "aec-engineer"
+      ]
+    },
+    {
+      "sku": "K6-03",
+      "category": "K6",
+      "categoryName": "Mernoki es CAD/FEM Automatizalas (AEC)",
+      "name": "AxisVM 27 COM-MCP + 1073 Hibakodjegyzek",
+      "languages": [
+        "HU",
+        "EN"
+      ],
+      "platform": "COM-MCP + XLSX/JSON (1073 konstans)",
+      "status": "READY",
+      "portal": "aec.ngd.hu",
+      "model": "Jegyzek Low-Ticket -> MCP Irodai Licenc",
+      "priceHuf": "9900 Ft (jegyzek) / 49e-190e",
+      "priceIntl": "€29 / €129-€490",
+      "notes": "Jegyzek azonnal eladhato; Inter-CAD partneri lehetoseg",
+      "liveUrl": "",
+      "githubUrl": "",
+      "quickWinRank": 0,
+      "personas": [
+        "aec-engineer"
+      ]
+    },
+    {
+      "sku": "K6-04",
+      "category": "K6",
+      "categoryName": "Mernoki es CAD/FEM Automatizalas (AEC)",
+      "name": "tartoszerkezeti-tervezes AI Skill Csomag",
+      "languages": [
+        "HU"
+      ],
+      "platform": "Agent Skill (Claude/MCP)",
+      "status": "READY",
+      "portal": "aec.ngd.hu",
+      "model": "AEC AI Bundle resze",
+      "priceHuf": "14900 Ft",
+      "priceIntl": "€39",
+      "notes": "Kotelezo kamarai ellenjegyzes disclaimer",
+      "liveUrl": "",
+      "githubUrl": "",
+      "quickWinRank": 0,
+      "personas": [
+        "aec-engineer"
+      ]
+    },
+    {
+      "sku": "K6-05",
+      "category": "K6",
+      "categoryName": "Mernoki es CAD/FEM Automatizalas (AEC)",
+      "name": "Generikus Mintatervek (Haz70 + 100 m2 Kapolna)",
+      "languages": [
+        "HU"
+      ],
+      "platform": "DWG/DXF + PDF + 3D",
+      "status": "READY",
+      "portal": "aec.ngd.hu",
+      "model": "Elotanulmanyi mintacsomag",
+      "priceHuf": "14900-29900 Ft",
+      "priceIntl": "€39-€79",
+      "notes": "CSAK generikus mintatervek; nem kiviteli terv!",
+      "liveUrl": "",
+      "githubUrl": "",
+      "quickWinRank": 0,
+      "personas": [
+        "aec-engineer"
+      ]
+    },
+    {
+      "sku": "K7-01",
+      "category": "K7",
+      "categoryName": "Promptkonyvtarak Jelentesek es KKV",
+      "name": "1000-es Produktivitasi Promptkonyvtar (383 o.)",
+      "languages": [
+        "HU",
+        "EN"
+      ],
+      "platform": "XLSX + CSV + DOCX + PDF + MD + ZIP",
+      "status": "READY",
+      "portal": "briefing.ngd.hu",
+      "model": "Azonnali Digitalis Letoltes + Csapatlicenc",
+      "priceHuf": "6900-9900 Ft / 49e csapat",
+      "priceIntl": "$29 (EN bovites utan)",
+      "notes": "QUICK WIN #2; 19/19 QA teszt sikeres",
+      "liveUrl": "",
+      "githubUrl": "",
+      "quickWinRank": 2,
+      "personas": [
+        "hr-kkv",
+        "mac-pro"
+      ]
+    },
+    {
+      "sku": "K7-02",
+      "category": "K7",
+      "categoryName": "Promptkonyvtarak Jelentesek es KKV",
+      "name": "MI a HR-ben 2026/2027 EU AI Act Jelentes + Landing",
+      "languages": [
+        "HU"
+      ],
+      "platform": "PDF (~60e kar. 13 fej.) + HTML oldal",
+      "status": "READY",
+      "portal": "briefing.ngd.hu",
+      "model": "B2B Jelentes + Konzultacios Csomag",
+      "priceHuf": "24900 Ft / 149000 Ft Pro",
+      "priceIntl": "€69 / €390",
+      "notes": "QUICK WIN #1; 70 revizio + kesz elorendelesi oldal",
+      "liveUrl": "",
+      "githubUrl": "",
+      "quickWinRank": 1,
+      "personas": [
+        "hr-kkv",
+        "mac-pro"
+      ]
+    },
+    {
+      "sku": "K7-03",
+      "category": "K7",
+      "categoryName": "Promptkonyvtarak Jelentesek es KKV",
+      "name": "Az MI Foglalkoztatasi Hatasai az EU-ban (2026-2030)",
+      "languages": [
+        "HU",
+        "EN"
+      ],
+      "platform": "Executive Report (DOCX/PDF)",
+      "status": "READY",
+      "portal": "briefing.ngd.hu",
+      "model": "B2B Jelentes / HR Csomag resze",
+      "priceHuf": "14900 Ft",
+      "priceIntl": "€39",
+      "notes": "Ketnyelvu szakpolitikai es HR elorejelzes",
+      "liveUrl": "",
+      "githubUrl": "",
+      "quickWinRank": 0,
+      "personas": [
+        "hr-kkv",
+        "mac-pro"
+      ]
+    },
+    {
+      "sku": "K7-04",
+      "category": "K7",
+      "categoryName": "Promptkonyvtarak Jelentesek es KKV",
+      "name": "PIPL / GDPR 11-Dok. Kina-EU Oktatasi & DreamApply (14 o.) Megfelelesi Csomag",
+      "languages": [
+        "HU",
+        "EN"
+      ],
+      "platform": "11 DOCX/PDF csomag + 14 o. DreamApply allasfoglalas + CERNET-GEANT meres",
+      "status": "READY",
+      "portal": "briefing.ngd.hu",
+      "model": "B2E Egyetemi Compliance Csomag (DreamApply/PIPL)",
+      "priceHuf": "99000-199000 Ft",
+      "priceIntl": "€249-€499",
+      "notes": "SZTE-specifikus DPO/incidens adatok nelkul! PIPL/CAC/GB/T 45574/EDPB/SCC/TIA alapu",
+      "liveUrl": "",
+      "githubUrl": "",
+      "quickWinRank": 0,
+      "personas": [
+        "hr-kkv",
+        "mac-pro"
+      ]
+    },
+    {
+      "sku": "K7-05",
+      "category": "K7",
+      "categoryName": "Promptkonyvtarak Jelentesek es KKV",
+      "name": "local-biz-kit KKV Digitalis Indulocsomag",
+      "languages": [
+        "HU",
+        "EN"
+      ],
+      "platform": "Sablonok + 7 napos inditasi tervek",
+      "status": "READY",
+      "portal": "briefing.ngd.hu",
+      "model": "KKV csomag + Kulcsrakesz bevezetes",
+      "priceHuf": "14900 Ft / 250e-450e B2B",
+      "priceIntl": "$39 / B2B",
+      "notes": "Gyors KKV digitalizacios termekcsomag",
+      "liveUrl": "",
+      "githubUrl": "",
+      "quickWinRank": 0,
+      "personas": [
+        "hr-kkv",
+        "mac-pro"
+      ]
+    },
+    {
+      "sku": "K7-06",
+      "category": "K7",
+      "categoryName": "Promptkonyvtarak Jelentesek es KKV",
+      "name": "Magyar Kereskedesi API-k (2026 MiCA) & Paper-Trading",
+      "languages": [
+        "HU"
+      ],
+      "platform": "Elemzes + Web/Python Dashboard",
+      "status": "BETA",
+      "portal": "briefing.ngd.hu",
+      "model": "Digitalis utmutato + kodcsomag",
+      "priceHuf": "12900 Ft",
+      "priceIntl": "€35",
+      "notes": "Kotelezo 'nem befektetesi tanacsadas' disclaimer!",
+      "liveUrl": "",
+      "githubUrl": "",
+      "quickWinRank": 0,
+      "personas": [
+        "hr-kkv",
+        "mac-pro"
+      ]
+    },
+    {
+      "sku": "K7-07",
+      "category": "K7",
+      "categoryName": "Promptkonyvtarak Jelentesek es KKV",
+      "name": "Uzleti Terv Mintak (Szakertoi · Humanoid · Audit AFA)",
+      "languages": [
+        "HU"
+      ],
+      "platform": "DOCX/PDF sablonok es utmutatok",
+      "status": "READY",
+      "portal": "briefing.ngd.hu",
+      "model": "Sabloncsomag (eladas elott szakmai lektor)",
+      "priceHuf": "9900-19900 Ft",
+      "priceIntl": "€29-€49",
+      "notes": "Afa-utmutato adoszakertoi ellenorzese ajanlott",
+      "liveUrl": "",
+      "githubUrl": "",
+      "quickWinRank": 0,
+      "personas": [
+        "hr-kkv",
+        "mac-pro"
+      ]
+    },
+    {
+      "sku": "K7-08",
+      "category": "K7",
+      "categoryName": "Promptkonyvtarak Jelentesek es KKV",
+      "name": "AI & SaaS Elofizetes-Koltsgeoptimalizalo Audit Playbook",
+      "languages": [
+        "HU",
+        "EN"
+      ],
+      "platform": "Munkalap + Audit-ellenorzolista (anonimizalt)",
+      "status": "READY",
+      "portal": "briefing.ngd.hu",
+      "model": "KKV/Kutatoi Lead Magnet / Low-Ticket",
+      "priceHuf": "4900-9900 Ft",
+      "priceIntl": "€15-€29",
+      "notes": "Sajat szamla- es kartyadatok nelkul, altalanositott sablonkent",
+      "liveUrl": "",
+      "githubUrl": "",
+      "quickWinRank": 0,
+      "personas": [
+        "hr-kkv",
+        "mac-pro"
+      ]
+    },
+    {
+      "sku": "K7-09",
+      "category": "K7",
+      "categoryName": "Promptkonyvtarak Jelentesek es KKV",
+      "name": "Akademiai 9-Bot Multi-Agent 'MI-Csapat' Blueprint & 10 Csatorna Playbook",
+      "languages": [
+        "HU",
+        "EN"
+      ],
+      "platform": "Szerepkori Prompt-csomag + Architektura + Lokalis LLM Masodik-Velemeny Szabaly",
+      "status": "READY",
+      "portal": "briefing.ngd.hu",
+      "model": "B2B/Akademiai AI-Munkafolyamat Playbook",
+      "priceHuf": "14900-29900 Ft",
+      "priceIntl": "€39-€79",
+      "notes": "Belso UUID-k nelkul, altalanos 9-szerepes multi-agent sablonkent (Tervezo/Kutato/Iro/Epito/Ellenorzo/Operator)",
+      "liveUrl": "",
+      "githubUrl": "",
+      "quickWinRank": 0,
+      "personas": [
+        "hr-kkv",
+        "mac-pro"
+      ]
+    },
+    {
+      "sku": "K7-10",
+      "category": "K7",
+      "categoryName": "Promptkonyvtarak Jelentesek es KKV",
+      "name": "MAB Egyetemi Tanari (2025) & MTA DSc (IX. oszt.) Kepletes Pont- es Kuszobkalkulator Sablon",
+      "languages": [
+        "HU"
+      ],
+      "platform": "Kepletes XLSX + Hianylista + Benyujtasi & Konyvkiadasi Forgatokonyv",
+      "status": "READY",
+      "portal": "briefing.ngd.hu",
+      "model": "Akademiai Palyazati Sabloncsomag",
+      "priceHuf": "9900-19900 Ft",
+      "priceIntl": "€29-€49",
+      "notes": "Kizarolag anonimizalt, ures sablonkent (szemelyes adatok K0-04 karantenban!)",
+      "liveUrl": "",
+      "githubUrl": "",
+      "quickWinRank": 0,
+      "personas": [
+        "hr-kkv",
+        "mac-pro"
+      ]
+    },
+    {
+      "sku": "K7-11",
+      "category": "K7",
+      "categoryName": "Promptkonyvtarak Jelentesek es KKV",
+      "name": "Tisza-Work x Bonafarm — Vallalati Tovabbkepzesi Munkavedelmi (Mt./Mvt./HACCP) & E-Szerzodes Portal",
+      "languages": [
+        "HU"
+      ],
+      "platform": "Full-Stack Python/Web Portal (GitHub Pages + Local :4200)",
+      "status": "LIVE",
+      "portal": "briefing.ngd.hu",
+      "model": "B2B White-Label HR & Munkavedelmi Portal (GitHub Pages LIVE)",
+      "priceHuf": "390e-990e Ft B2B",
+      "priceIntl": "€990-€2500 B2B",
+      "notes": "2012. evi I. tv. (Mt.) + 1993. evi XCIII. tv. (Mvt.) + 2026 berminimum + HACCP e-szerzodeskotes — GitHub Pages LIVE!",
+      "liveUrl": "https://ngdgabi.github.io/tisza-work-bonafarm-portal/",
+      "githubUrl": "https://github.com/ngdgabi/tisza-work-bonafarm-portal",
+      "quickWinRank": 0,
+      "personas": [
+        "hr-kkv",
+        "mac-pro"
+      ]
+    },
+    {
+      "sku": "K8-01",
+      "category": "K8",
+      "categoryName": "Tudomanyos Monografiak es Publikaciok",
+      "name": "Similis simili gaudet — DSc & MeRSZ Monografia (2026-11-28e / c)",
+      "languages": [
+        "HU"
+      ],
+      "platform": "313 o. DOCX/PDF/ZIP (v28e & monografia c) + Scholar Atlas",
+      "status": "READY",
+      "portal": "research.ngdatlas.com",
+      "model": "Kiadoi jogdij (Akademiai/MeRSZ) + Presztizs",
+      "priceHuf": "Kiadoi szerzodes",
+      "priceIntl": "Kiadoi szerzodes",
+      "notes": "Sorrend: DSc vedes utan MeRSZ publikalas!",
+      "liveUrl": "",
+      "githubUrl": "",
+      "quickWinRank": 0,
+      "personas": [
+        "researcher",
+        "educator"
+      ]
+    },
+    {
+      "sku": "K8-02",
+      "category": "K8",
+      "categoryName": "Tudomanyos Monografiak es Publikaciok",
+      "name": "Mate-Toth Andras: Szabadsag es populizmus (HU forditas)",
+      "languages": [
+        "HU"
+      ],
+      "platform": "317 o. DOCX/PDF + 6 o. poziciopapir",
+      "status": "READY",
+      "portal": "research.ngdatlas.com",
+      "model": "Kiadoi/szerzoi megallapodas alapjan",
+      "priceHuf": "Megallapodas szerint",
+      "priceIntl": "Megallapodas szerint",
+      "notes": "Szerzoi es kiadoi engedely kotelezo publikalas elott!",
+      "liveUrl": "",
+      "githubUrl": "",
+      "quickWinRank": 0,
+      "personas": [
+        "researcher",
+        "educator"
+      ]
+    },
+    {
+      "sku": "K8-03",
+      "category": "K8",
+      "categoryName": "Tudomanyos Monografiak es Publikaciok",
+      "name": "MI-tamogatott Konstruktivista Grounded Theory (HU/EN)",
+      "languages": [
+        "HU",
+        "EN"
+      ],
+      "platform": "Standard + Konyvfejezet",
+      "status": "READY",
+      "portal": "research.ngdatlas.com",
+      "model": "Kiadoi publikacio + Fizetos Workshop",
+      "priceHuf": "29000 Ft/fo workshop",
+      "priceIntl": "€79/fo workshop",
+      "notes": "Magas erteku modszertani trening alapja",
+      "liveUrl": "",
+      "githubUrl": "",
+      "quickWinRank": 0,
+      "personas": [
+        "researcher",
+        "educator"
+      ]
+    },
+    {
+      "sku": "K8-04",
+      "category": "K8",
+      "categoryName": "Tudomanyos Monografiak es Publikaciok",
+      "name": "Q1 Nemzetkozi Folyoirat-Cikkcsomagok (EJFR/IHR/stb.)",
+      "languages": [
+        "HU",
+        "EN"
+      ],
+      "platform": "Peer-reviewed Q1 keziratok (OA)",
+      "status": "LIVE",
+      "portal": "research.ngdatlas.com",
+      "model": "Open Access / Akademiai presztizs",
+      "priceHuf": "0 Ft (OA)",
+      "priceIntl": "$0 (OA)",
+      "notes": "Folyoirat embargo/OA szabalyok betartasa",
+      "liveUrl": "",
+      "githubUrl": "",
+      "quickWinRank": 0,
+      "personas": [
+        "researcher",
+        "educator"
+      ]
+    },
+    {
+      "sku": "K8-05",
+      "category": "K8",
+      "categoryName": "Tudomanyos Monografiak es Publikaciok",
+      "name": "Torteneti & Vallastudomanyi Forraskiadvanyok",
+      "languages": [
+        "HU",
+        "EN"
+      ],
+      "platform": "Word + SRT + PPTX + Google Docs",
+      "status": "READY",
+      "portal": "research.ngdatlas.com",
+      "model": "E-konyv / Nyilt tudomanyos archivu",
+      "priceHuf": "0-4900 Ft",
+      "priceIntl": "$0-$15",
+      "notes": "J. R. Lewis / Apro Matyas jogutodi engedely ellenorzese",
+      "liveUrl": "",
+      "githubUrl": "",
+      "quickWinRank": 0,
+      "personas": [
+        "researcher",
+        "educator"
+      ]
+    },
+    {
+      "sku": "K8-06",
+      "category": "K8",
+      "categoryName": "Tudomanyos Monografiak es Publikaciok",
+      "name": "Kereszteny Oktataspolitikai White Paper & KOVASZ",
+      "languages": [
+        "HU"
+      ],
+      "platform": "DOCX vitairat es keretdokumentum",
+      "status": "BETA",
+      "portal": "research.ngdatlas.com",
+      "model": "Ingyenes Thought Leadership / Vitairat",
+      "priceHuf": "0 Ft",
+      "priceIntl": "$0",
+      "notes": "Tervezet; kozossegi egyeztetes utan publikalhato",
+      "liveUrl": "",
+      "githubUrl": "",
+      "quickWinRank": 0,
+      "personas": [
+        "researcher",
+        "educator"
+      ]
+    },
+    {
+      "sku": "K8-07",
+      "category": "K8",
+      "categoryName": "Tudomanyos Monografiak es Publikaciok",
+      "name": "Szemelyes Akademiai Portfolio (v4) & MTMT Tarsszerzoi Graf Motor",
+      "languages": [
+        "HU",
+        "EN"
+      ],
+      "platform": "Statikus HTML/JS/SVG + Netlify (CSP/HSTS)",
+      "status": "LIVE",
+      "portal": "research.ngdatlas.com",
+      "model": "Markahub (kivaltja a €864/ev Wix-et!) + White-Label Sablon",
+      "priceHuf": "19900-49000 Ft (sablon)",
+      "priceIntl": "€49-€129 (sablon)",
+      "notes": "106 MTMT tetel, 36 tarsszerzo, 9 SVG; azonnali €864/ev megtakaritas Wix helyett!",
+      "liveUrl": "https://ngd-nagygabordaniel.netlify.app",
+      "githubUrl": "",
+      "quickWinRank": 0,
+      "personas": [
+        "researcher",
+        "educator"
+      ]
+    },
+    {
+      "sku": "K8-08",
+      "category": "K8",
+      "categoryName": "Tudomanyos Monografiak es Publikaciok",
+      "name": "Folyoirat Scopus & WoS (ESCI) Indexalasi Audit-Keretrendszer & Utmutato",
+      "languages": [
+        "HU",
+        "EN"
+      ],
+      "platform": "8-lepeses Audit Utmutato + COPE/MI Etikai Sablon + Utemterv",
+      "status": "READY",
+      "portal": "research.ngdatlas.com",
+      "model": "Folyoirat-szerkesztosegi B2E Audit & Tanacsadas",
+      "priceHuf": "29900 Ft / 250e+ B2E",
+      "priceIntl": "€79 / €690+ B2E",
+      "notes": "Magan Belvedere-level nelkul, altalanositott Scopus/WoS ESCI indexalasi utmutatokent",
+      "liveUrl": "",
+      "githubUrl": "",
+      "quickWinRank": 0,
+      "personas": [
+        "researcher",
+        "educator"
+      ]
+    },
+    {
+      "sku": "K8-09",
+      "category": "K8",
+      "categoryName": "Tudomanyos Monografiak es Publikaciok",
+      "name": "Secular Frontier (1-2. resz) — Vallasszociologiai Kepregeny-Sorozat",
+      "languages": [
+        "EN"
+      ],
+      "platform": "2x PDF Kepregeny (4 o. + 12 o., 6 MB)",
+      "status": "READY",
+      "portal": "research.ngdatlas.com",
+      "model": "Digitalis E-Kepregeny / Oktatasi Lead Magnet",
+      "priceHuf": "2900-4900 Ft",
+      "priceIntl": "$7-$12",
+      "notes": "Marx, Durkheim, Weber, Casanova szekularizacios elmeletei kepregenyben; kivalo oktatasi/Gumroad termek",
+      "liveUrl": "",
+      "githubUrl": "",
+      "quickWinRank": 0,
+      "personas": [
+        "researcher",
+        "educator"
+      ]
+    },
+    {
+      "sku": "K8-10",
+      "category": "K8",
+      "categoryName": "Tudomanyos Monografiak es Publikaciok",
+      "name": "What Petres RED Measures in Transformer Hidden States (Nagy-Petres Q1 Csomag)",
+      "languages": [
+        "HU",
+        "EN"
+      ],
+      "platform": "13.6 MB Q1 Beadasi & Replikacios Csomag (EN/HU DOCX+PDF + Python + Abrak + SHA256)",
+      "status": "READY",
+      "portal": "research.ngdatlas.com",
+      "model": "Q1 Folyoirat-publikacio / Kutatoi presztizs",
+      "priceHuf": "0 Ft (Q1 cikk)",
+      "priceIntl": "$0 (Q1 cikk)",
+      "notes": "Tarszerzoi (Petres Tibor) jovaagyas szukseges; SambaLingo-Hungarian-Chat residual-stream RED kiserlet + teljes Python replikacio",
+      "liveUrl": "",
+      "githubUrl": "",
+      "quickWinRank": 0,
+      "personas": [
+        "researcher",
+        "educator"
+      ]
+    },
+    {
+      "sku": "K8-11",
+      "category": "K8",
+      "categoryName": "Tudomanyos Monografiak es Publikaciok",
+      "name": "Szcientologia-tagsag 2021 — Atdolgozott Kezirat & Reprodukcios Csomag (Nagy-Nemes-Paizs)",
+      "languages": [
+        "HU"
+      ],
+      "platform": "Atdolgozott DOCX + Statisztikai Valtozasjegyzek PDF + Ujraszamitas ZIP",
+      "status": "READY",
+      "portal": "research.ngdatlas.com",
+      "model": "Tudomanyos Folyoirat-publikacio (Tarszerzoi)",
+      "priceHuf": "0 Ft (Tudomanyos)",
+      "priceIntl": "$0 (Tudomanyos)",
+      "notes": "Tarszerzoi (Nemes, Paizs) egyeztetes kell; nyers kerdoivadatok (coshunadatok.zip) szigoruan K0-11!",
+      "liveUrl": "",
+      "githubUrl": "",
+      "quickWinRank": 0,
+      "personas": [
+        "researcher",
+        "educator"
+      ]
+    },
+    {
+      "sku": "K8-12",
+      "category": "K8",
+      "categoryName": "Tudomanyos Monografiak es Publikaciok",
+      "name": "The Entropy of Syntax: Direct Mathematical Architecture (Q1 RSOS v2 & MLWA v3 Beadasi Csomag)",
+      "languages": [
+        "EN"
+      ],
+      "platform": "Q1 Beadasi Csomag (RSOS Grant 9339 v2 + MLWA Grant 9338 v3 + SHA256 + Multi-LLM Konszenzus)",
+      "status": "READY",
+      "portal": "research.ngdatlas.com",
+      "model": "Q1 Nemzetkozi Folyoirat (RSOS / MLWA)",
+      "priceHuf": "0 Ft (Q1 / OA)",
+      "priceIntl": "$0 (Q1 / OA)",
+      "notes": "Dec. 2. veglegesitett RSOS v2 & MLWA v3 beadasi csomagok SHA-256 ellenorzessel",
+      "liveUrl": "",
+      "githubUrl": "",
+      "quickWinRank": 0,
+      "personas": [
+        "researcher",
+        "educator"
+      ]
+    },
+    {
+      "sku": "K8-13",
+      "category": "K8",
+      "categoryName": "Tudomanyos Monografiak es Publikaciok",
+      "name": "Support and Dissent in Hungarian Facebook Comment Sections (2026) — Intersections & Mediakutato Csomag",
+      "languages": [
+        "HU",
+        "EN"
+      ],
+      "platform": "Intersections EN DOCX + Mediakutato HU DOCX + 1000 Komment CSV + Python Reprodukcio + 4 PNG Tabla",
+      "status": "READY",
+      "portal": "research.ngdatlas.com",
+      "model": "Q1/MTMT Folyoirat-publikacio + Nyilt Reprodukcios Csomag",
+      "priceHuf": "0 Ft (OA / Kutatas)",
+      "priceIntl": "$0 (OA / Kutatas)",
+      "notes": "1000 nyilvanos FB-komment (24 poszt, 4 oldal), kodkonyv es recompute_results.py teljes reprodukcioval",
+      "liveUrl": "",
+      "githubUrl": "",
+      "quickWinRank": 0,
+      "personas": [
+        "researcher",
+        "educator"
+      ]
+    },
+    {
+      "sku": "K8-14",
+      "category": "K8",
+      "categoryName": "Tudomanyos Monografiak es Publikaciok",
+      "name": "Can Technological Deflation Offset the Inflation Risk of Modern Monetary Theory? (HSSC v10)",
+      "languages": [
+        "EN"
+      ],
+      "platform": "HSSC v10 Anonim Q1 Beadasi Csomag (Grant 9341 · 50/50 QA Ellenorzes + Supplementary ZIP + SHA256)",
+      "status": "READY",
+      "portal": "research.ngdatlas.com",
+      "model": "Q1 Nemzetkozi Folyoirat (Humanities & Social Sciences Communications)",
+      "priceHuf": "0 Ft (Q1 / OA)",
+      "priceIntl": "$0 (Q1 / OA)",
+      "notes": "MMT, funkcionalis penzugyek, technologiai deflacio, Japan empirikus vizsgalat; Dec. 2. HSSC v10 beadasi kesz csomag",
+      "liveUrl": "",
+      "githubUrl": "",
+      "quickWinRank": 0,
+      "personas": [
+        "researcher",
+        "educator"
+      ]
+    },
+    {
+      "sku": "K8-15",
+      "category": "K8",
+      "categoryName": "Tudomanyos Monografiak es Publikaciok",
+      "name": "Plausible Gradients, Implausible Levels: Benchmarking Early U.S. ChatGPT Survey (CHBR v3)",
+      "languages": [
+        "EN"
+      ],
+      "platform": "Q1 CHBR v3 Beadasi Csomag (Grant 9340 · Alairt Etikai & PI Nyilatkozat + Reprodukcios Mappa)",
+      "status": "READY",
+      "portal": "research.ngdatlas.com",
+      "model": "Q1 Modszertani Folyoirat (CHBR / MDA)",
+      "priceHuf": "0 Ft (Q1 / OA)",
+      "priceIntl": "$0 (Q1 / OA)",
+      "notes": "Dec. 2. veglegesitett CHBR v3 csomag (n=800 US Pollfish benchmark); egyeni nyers Pollfish export privat marad",
+      "liveUrl": "",
+      "githubUrl": "",
+      "quickWinRank": 0,
+      "personas": [
+        "researcher",
+        "educator"
+      ]
+    },
+    {
+      "sku": "K9-01",
+      "category": "K9",
+      "categoryName": "Automatizalt Hirlevel es Media Okoszisztema",
+      "name": "Jay Gould Hirszemle (Napi & Egyhazi Kiadasok)",
+      "languages": [
+        "HU"
+      ],
+      "platform": "HTML + PDF (11 o.) + Archivu",
+      "status": "LIVE",
+      "portal": "briefing.ngd.hu",
+      "model": "Freemium heti -> Premium napi elofizetes",
+      "priceHuf": "2490 Ft/ho / 22900 Ft/ev",
+      "priceIntl": "€6.90/ho / €65/ev",
+      "notes": "3 csatorna; 149e Ft/ev szerkesztosegi csomag",
+      "liveUrl": "",
+      "githubUrl": "",
+      "quickWinRank": 0,
+      "personas": [
+        "hr-kkv",
+        "researcher"
+      ]
+    },
+    {
+      "sku": "K9-02",
+      "category": "K9",
+      "categoryName": "Automatizalt Hirlevel es Media Okoszisztema",
+      "name": "Pandoc/Lua/CSS Automatizalt Hirszemle Motor",
+      "languages": [
+        "HU",
+        "EN"
+      ],
+      "platform": "Bash + Pandoc + Lua + CSS + n8n",
+      "status": "READY",
+      "portal": "briefing.ngd.hu",
+      "model": "White-Label Kiadoi Sablon Licenc",
+      "priceHuf": "29900 Ft",
+      "priceIntl": "$79",
+      "notes": "Tartalomgyartoknak es kutatointezeteknek",
+      "liveUrl": "",
+      "githubUrl": "",
+      "quickWinRank": 0,
+      "personas": [
+        "hr-kkv",
+        "researcher"
+      ]
+    },
+    {
+      "sku": "K9-03",
+      "category": "K9",
+      "categoryName": "Automatizalt Hirlevel es Media Okoszisztema",
+      "name": "Instagram Field Notes & Social Csomag",
+      "languages": [
+        "HU",
+        "EN"
+      ],
+      "platform": "Kepek + Feliratok + Portre (ZIP)",
+      "status": "LIVE",
+      "portal": "briefing.ngd.hu",
+      "model": "Organikus forgalomterelo (Top-of-Funnel)",
+      "priceHuf": "0 Ft (Marketing)",
+      "priceIntl": "$0 (Marketing)",
+      "notes": "10 kesz poszt + profilportre",
+      "liveUrl": "",
+      "githubUrl": "",
+      "quickWinRank": 0,
+      "personas": [
+        "hr-kkv",
+        "researcher"
+      ]
+    },
+    {
+      "sku": "K9-04",
+      "category": "K9",
+      "categoryName": "Automatizalt Hirlevel es Media Okoszisztema",
+      "name": "AI Beszelo Avatar & 3-Nyelvu Hangklon Pipeline",
+      "languages": [
+        "HU",
+        "EN",
+        "ZH"
+      ],
+      "platform": "HeyGen + ElevenLabs + MP4 + Mac",
+      "status": "BETA",
+      "portal": "academy.ngdatlas.com",
+      "model": "Belso video-marketing es kurzus-gyarto motor",
+      "priceHuf": "Belso szorzomotor",
+      "priceIntl": "Belso szorzomotor",
+      "notes": "HeyGen API hozzafers bovitese szukseges",
+      "liveUrl": "",
+      "githubUrl": "",
+      "quickWinRank": 0,
+      "personas": [
+        "hr-kkv",
+        "researcher"
+      ]
+    }
+  ]
+}

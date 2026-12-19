@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="hu" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NGD Atlas 2026 — Teljes Termékpaletta & Katalógus (HU / EN / 中文)</title>
+  <meta name="description" content="Unified 2026 product portfolio and interactive catalog of Dr. habil. Nagy Gábor Dániel: 129 digital products across AI/Rust/Quantum academies, University LMS, macOS apps, creative games, and CNPROOF research platforms." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/catalog.css" />
+</head>
+<body>
+  <header class="top-nav">
+    <div class="top-nav-inner">
+      <a class="brand-lockup" href="#top">
+        <span class="brand-serif">NGD Atlas</span>
+        <span class="brand-mono" data-i18n="brandSub">Egységes Termékpaletta · 2026</span>
+      </a>
+
+      <nav class="nav-menu" aria-label="Catalog navigation">
+        <a href="#pillars" data-i18n="nav.pillars">Pillérek</a>
+        <a href="#flagship" data-i18n="nav.flagship">2026 Újdonságok</a>
+        <a href="#directory" data-i18n="nav.catalog">Teljes Katalógus</a>
+        <a href="#ecosystem" data-i18n="nav.ecosystem">Ökoszisztéma</a>
+      </nav>
+
+      <div class="nav-right">
+        <div class="lang-group" role="group" aria-label="Language switcher">
+          <button class="lang-btn active" data-lang="hu" type="button">HU</button>
+          <button class="lang-btn" data-lang="en" type="button">EN</button>
+          <button class="lang-btn" data-lang="zh" type="button">中文</button>
+        </div>
+        <button class="icon-round" id="themeBtn" type="button" title="Toggle Ivory / Obsidian theme" aria-label="Toggle theme">☾</button>
+        <a class="capsule" href="#directory" data-i18n="nav.openCatalog">Katalógus ↓</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- MONUMENTAL EDITORIAL HERO -->
+    <section class="hero-stage">
+      <div class="wrap">
+        <div class="hero-art-frame">
+          <img src="./assets/atlas-hero.jpg" alt="NGD Atlas architectural museum hall of floating knowledge monoliths" />
+          <div class="hero-art-top">
+            <span class="hero-kicker" data-i18n="hero.kicker">NGD ATLAS 2026</span>
+            <span class="hero-kicker" data-i18n="hero.edition">2026. DECEMBER · HU / EN / 中文</span>
+          </div>
+
+          <div class="hero-art-bottom">
+            <h1 class="hero-monument">
+              <span data-i18n="hero.title1">Tudás, szoftver,</span><br />
+              <em data-i18n="hero.title2">egy egységes atlaszban.</em>
+            </h1>
+            <div class="hero-bottom-grid">
+              <div>
+                <p class="hero-lede" data-i18n="hero.lede"></p>
+                <div class="hero-cta-row">
+                  <a class="capsule on-dark" href="#directory" data-i18n="hero.ctaBrowse">129 termék böngészése</a>
+                  <a class="capsule on-dark-ghost" href="#flagship" data-i18n="hero.ctaFlagship">Decemberi újdonságok</a>
+                  <a class="capsule on-dark-ghost" id="heroFigmaLink" href="https://www.figma.com/design/zGDphtu0jWoGCyFu9dm6Tj" target="_blank" rel="noopener" data-i18n="hero.ctaFigma">Figma Design System ↗</a>
+                </div>
+              </div>
+              <div class="hero-metrics">
+                <div class="hero-metric"><strong id="metricTotal">129</strong><span data-i18n="hero.mProducts">Publikus termék</span></div>
+                <div class="hero-metric"><strong id="metricLive">28</strong><span data-i18n="hero.mLive">Élő webes portál</span></div>
+                <div class="hero-metric"><strong id="metricGithub">72</strong><span data-i18n="hero.mRepos">GitHub repó</span></div>
+                <div class="hero-metric"><strong style="color:#f3c49d;">+23</strong><span data-i18n="hero.mNew">Dec. 2026 bővítés</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6 ILLUSTRATED PRODUCT PILLARS -->
+    <section class="section" id="pillars">
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <p class="sec-kicker" data-i18n="pillars.kicker"></p>
+            <h2 class="sec-title" data-i18n="pillars.title"></h2>
+          </div>
+          <p class="sec-sub" data-i18n="pillars.sub"></p>
+        </div>
+        <div class="pillar-gallery" id="pillarGallery"></div>
+      </div>
+    </section>
+
+    <!-- DECEMBER 2026 FLAGSHIP SPOTLIGHT -->
+    <section class="section" id="flagship">
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <p class="sec-kicker" data-i18n="flagship.kicker"></p>
+            <h2 class="sec-title" data-i18n="flagship.title"></h2>
+          </div>
+          <p class="sec-sub" data-i18n="flagship.sub"></p>
+        </div>
+        <div class="flagship-grid" id="flagshipGrid"></div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE 129-PRODUCT DIRECTORY -->
+    <section class="section" id="directory">
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <p class="sec-kicker" data-i18n="directory.kicker"></p>
+            <h2 class="sec-title" data-i18n="directory.title"></h2>
+          </div>
+          <p class="sec-sub" data-i18n="directory.sub"></p>
+        </div>
+
+        <div class="catalog-controls">
+          <input class="search-box" id="searchInput" type="search" placeholder="Search..." />
+          <select class="filter-select" id="statusFilter">
+            <option value="ALL" data-i18n="directory.allStatus">All statuses</option>
+            <option value="LIVE">LIVE</option>
+            <option value="READY">READY</option>
+            <option value="BETA">BETA</option>
+          </select>
+          <select class="filter-select" id="langFilter">
+            <option value="ALL" data-i18n="directory.allLangs">All languages</option>
+            <option value="HU">HU</option>
+            <option value="EN">EN</option>
+            <option value="ZH">中文 (ZH)</option>
+            <option value="DE">DE</option>
+            <option value="IT">IT</option>
+          </select>
+          <label class="capsule outline" style="height:44px; border-radius:4px; justify-content:center;">
+            <input type="checkbox" id="liveOnlyCheck" />
+            <span data-i18n="directory.onlyLive">Live web only</span>
+          </label>
+        </div>
+
+        <div class="cat-pills" id="catPills"></div>
+
+        <div class="result-bar">
+          <span id="resultCounter">129 / 129</span>
+          <button class="mini-btn" id="resetFiltersBtn" type="button">Reset filters</button>
+        </div>
+
+        <div class="product-grid" id="productGrid"></div>
+      </div>
+    </section>
+
+    <!-- OFFICIAL ECOSYSTEM & PLATFORM LOGOS -->
+    <section class="section" id="ecosystem">
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <p class="sec-kicker" data-i18n="ecosystem.kicker"></p>
+            <h2 class="sec-title" data-i18n="ecosystem.title"></h2>
+          </div>
+          <p class="sec-sub" data-i18n="ecosystem.sub"></p>
+        </div>
+        <div class="eco-grid" id="ecoGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- WALLPAPER PROJECTS CLOSING CHARCOAL BAND -->
+  <footer class="closing-band">
+    <div class="wrap">
+      <div class="closing-grid">
+        <div>
+          <h2 class="closing-title" data-i18n="closing.title"></h2>
+          <p style="color:rgba(251,249,243,0.74); max-width:560px; margin:0 0 24px;" data-i18n="closing.sub"></p>
+          <div class="hero-cta-row">
+            <a class="capsule on-dark" href="https://github.com/ngdgabi/ngd-product-catalog" target="_blank" rel="noopener" data-i18n="closing.btnRepo">GitHub Catalog Repo</a>
+            <a class="capsule on-dark-ghost" href="https://cnproof.com/" target="_blank" rel="noopener" data-i18n="closing.btnCnproof">cnproof.com</a>
+            <a class="capsule on-dark-ghost" href="https://ngdgabi.github.io/rust-academy/" target="_blank" rel="noopener" data-i18n="closing.btnRust">Rust Academy</a>
+          </div>
+          <div class="closing-socials" id="closingSocials"></div>
+        </div>
+        <div style="border:1px solid rgba(251,249,243,0.16); padding:10px; background:#101010;">
+          <img src="./assets/pillar-research-cnproof.jpg" alt="East-West research bridge artwork" style="width:100%; aspect-ratio:16/10; object-fit:cover;" />
+        </div>
+      </div>
+      <div class="closing-bottom">
+        <span data-i18n="closing.rights"></span>
+        <span>cnproof.com/catalog · ngdgabi.github.io/ngd-product-catalog</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- PRODUCT DETAIL MODAL -->
+  <div class="modal-bg" id="detailModal" role="dialog" aria-modal="true">
+    <div class="modal-box">
+      <button class="modal-x" id="modalClose" type="button" aria-label="Close">✕</button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="./js/catalog-i18n.js"></script>
+  <script src="./js/catalog-app.js"></script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+# Caddyfile snippet to expose the full NGD Atlas 2026 Product Catalog at https://cnproof.com/catalog/
+# Option A — Static directory (recommended, zero external dependency, China-proof fast!)
+#   Copy this repository into /srv/cnproof-catalog and place inside your `cnproof.com { ... }` block:
+
+handle /catalog {
+    redir /catalog/ 308
+}
+
+handle_path /catalog/* {
+    root * /srv/cnproof-catalog
+    file_server
+    header Content-Security-Policy "default-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; script-src 'self'; img-src 'self' data:; connect-src 'self'; frame-ancestors 'none';"
+}
+
+# Option B — Zero-sync reverse proxy directly to GitHub Pages (auto-updates on every git push!):
+# handle_path /catalog/* {
+#     reverse_proxy https://ngdgabi.github.io {
+#         header_up Host ngdgabi.github.io
+#     }
+# }
