@@ -5,6 +5,8 @@
 
   const NEW_2026_12_SKUS = new Set([
     "K1-20","K1-21","K1-22","K1-23","K1-24","K1-25","K1-26","K1-27","K1-28","K1-29",
+    "K1-30","K1-31","K1-32","K1-33","K1-34","K1-35","K1-36","K1-37","K1-38","K1-39",
+    "K1-40","K1-41","K1-42","K1-43","K1-44","K1-45","K1-46","K1-47","K1-48","K1-49",
     "K2-27","K2-28","K2-29","K2-30","K2-31","K2-32","K2-33",
     "K3-10","K4-13","K4-14","K4-15","K4-16","K4-17","K5-06","K5-07"
   ]);
@@ -39,6 +41,7 @@
     theme: localStorage.getItem("ngd_catalog_theme") || "light",
     items: [],
     selectedCats: [],
+    selectedSkus: null,
     search: "",
     status: "ALL",
     langFilter: "ALL",
@@ -74,6 +77,7 @@
     document.querySelectorAll(".lang-btn").forEach((b) => b.classList.toggle("active", b.dataset.lang === state.lang));
 
     renderPillars();
+    renderSynergies();
     renderFlagships();
     renderCatPills();
     renderProducts();
@@ -105,6 +109,37 @@
       el.addEventListener("click", () => {
         const p = items[Number(el.dataset.pillarIdx)];
         state.selectedCats = [...p.cats];
+        renderCatPills();
+        renderProducts();
+        document.getElementById("directory").scrollIntoView({ behavior: "smooth" });
+      });
+    });
+  }
+
+  function renderSynergies() {
+    const bundles = t("synergies.bundles") || [];
+    const btnLbl = t("synergies.filterBtn");
+    const grid = document.getElementById("synergyGrid");
+    if (!grid) return;
+    grid.innerHTML = bundles.map((b, i) => `
+      <div class="flagship-card" style="border-top:3px solid ${i % 2 === 0 ? "var(--jade)" : "var(--accent)"};">
+        <div class="flagship-sku" style="color:${i % 2 === 0 ? "var(--jade)" : "var(--accent)"};">
+          <span>${esc(b.tag)}</span>
+          <span>${b.skus.length} SKU</span>
+        </div>
+        <h4>${esc(b.title)}</h4>
+        <p>${esc(b.desc)}</p>
+        <div class="prod-actions">
+          <button class="mini-btn primary" data-bundle-idx="${i}" type="button">${esc(btnLbl)}</button>
+        </div>
+      </div>
+    `).join("");
+
+    grid.querySelectorAll("[data-bundle-idx]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const b = bundles[Number(btn.dataset.bundleIdx)];
+        state.selectedCats = [];
+        state.selectedSkus = new Set(b.skus);
         renderCatPills();
         renderProducts();
         document.getElementById("directory").scrollIntoView({ behavior: "smooth" });
@@ -150,6 +185,7 @@
 
     document.querySelectorAll("[data-cat]").forEach((btn) => {
       btn.addEventListener("click", () => {
+        state.selectedSkus = null;
         const c = btn.dataset.cat;
         if (c === "ALL") state.selectedCats = [];
         else state.selectedCats = state.selectedCats.includes(c) ? state.selectedCats.filter((x) => x !== c) : [c];
@@ -162,6 +198,7 @@
   function renderProducts() {
     const q = state.search.trim().toLowerCase();
     const list = state.items.filter((it) => {
+      if (state.selectedSkus && !state.selectedSkus.has(it.sku)) return false;
       if (state.selectedCats.length && !state.selectedCats.includes(it.category)) return false;
       if (state.status !== "ALL" && it.status !== state.status) return false;
       if (state.langFilter !== "ALL" && !it.languages.includes(state.langFilter)) return false;
@@ -304,6 +341,7 @@
 
     document.getElementById("resetFiltersBtn").addEventListener("click", () => {
       state.selectedCats = [];
+      state.selectedSkus = null;
       state.search = "";
       state.status = "ALL";
       state.langFilter = "ALL";

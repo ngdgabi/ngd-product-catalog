@@ -1,9 +1,9 @@
 {
   "generatedAt": "2026-12-19",
   "owner": "Dr. habil. Nagy Gábor Dániel · NGD Atlas",
-  "totalCount": 131,
-  "liveWebCount": 30,
-  "githubCount": 81,
+  "totalCount": 151,
+  "liveWebCount": 50,
+  "githubCount": 101,
   "items": [
     {
       "sku": "K1-01",
@@ -722,6 +722,490 @@
       "notes": "54 lecke, 6 jatek, pgvector RAG & Pundit Policy Pro laborok, Refero+Figma Crimson Obsidian design",
       "liveUrl": "https://ngdgabi.github.io/rails-academy/",
       "githubUrl": "https://github.com/ngdgabi/rails-academy",
+      "quickWinRank": 0,
+      "personas": [
+        "ai-engineer",
+        "researcher"
+      ]
+    },
+    {
+      "sku": "K1-30",
+      "category": "K1",
+      "categoryName": "AI/ML es Adattudomanyi Kurzusok",
+      "name": "Python & AI Engineering Academy — Trilingual Interactive Python 3.13 & Agentic Studio",
+      "languages": [
+        "HU",
+        "EN",
+        "ZH"
+      ],
+      "platform": "Statikus Web + Step Debugger + Weather Desk (None vs 0C) + FastAPI/Pydantic MCP Studio + Stripe Kit",
+      "status": "LIVE",
+      "portal": "academy.ngdatlas.com",
+      "model": "Freemium (49 alap) + Pro Builder / Team (Stripe kesz)",
+      "priceHuf": "6990 Ft/ho (4590 Ft eves)",
+      "priceIntl": "$19/mo ($12/mo annual)",
+      "notes": "54 lecke, 6 jatek, asyncio, Pydantic v2 & Agentic MCP Pro laborok, Refero+Figma design",
+      "liveUrl": "https://ngdgabi.github.io/python-academy/",
+      "githubUrl": "https://github.com/ngdgabi/python-academy",
+      "quickWinRank": 0,
+      "personas": [
+        "ai-engineer",
+        "researcher"
+      ]
+    },
+    {
+      "sku": "K1-31",
+      "category": "K1",
+      "categoryName": "AI/ML es Adattudomanyi Kurzusok",
+      "name": "Go & Cloud Systems Academy — Trilingual Interactive Go 1.24 & Agentic Concurrency",
+      "languages": [
+        "HU",
+        "EN",
+        "ZH"
+      ],
+      "platform": "Statikus Web + Goroutine Step Debugger + Weather Desk (nil vs 0C) + MCP/gRPC Studio + Stripe Kit",
+      "status": "LIVE",
+      "portal": "academy.ngdatlas.com",
+      "model": "Freemium (49 alap) + Pro Builder / Team (Stripe kesz)",
+      "priceHuf": "6990 Ft/ho (4590 Ft eves)",
+      "priceIntl": "$19/mo ($12/mo annual)",
+      "notes": "54 lecke, 6 jatek, goroutine, channels & distributed MCP server Pro laborok, Refero+Figma design",
+      "liveUrl": "https://ngdgabi.github.io/go-academy/",
+      "githubUrl": "https://github.com/ngdgabi/go-academy",
+      "quickWinRank": 0,
+      "personas": [
+        "ai-engineer",
+        "researcher"
+      ]
+    },
+    {
+      "sku": "K1-32",
+      "category": "K1",
+      "categoryName": "AI/ML es Adattudomanyi Kurzusok",
+      "name": "C++23 High-Performance Systems Academy — Trilingual Modern C++ & Agentic Studio",
+      "languages": [
+        "HU",
+        "EN",
+        "ZH"
+      ],
+      "platform": "Statikus Web + RAII Step Debugger + Weather Desk (std::nullopt vs 0C) + SIMD/MCP Studio + Stripe Kit",
+      "status": "LIVE",
+      "portal": "academy.ngdatlas.com",
+      "model": "Freemium (49 alap) + Pro Builder / Team (Stripe kesz)",
+      "priceHuf": "6990 Ft/ho (4590 Ft eves)",
+      "priceIntl": "$19/mo ($12/mo annual)",
+      "notes": "54 lecke, 6 jatek, RAII, concepts, ranges, llama.cpp/ONNX MCP Pro laborok, Refero+Figma design",
+      "liveUrl": "https://ngdgabi.github.io/cpp-academy/",
+      "githubUrl": "https://github.com/ngdgabi/cpp-academy",
+      "quickWinRank": 0,
+      "personas": [
+        "ai-engineer",
+        "researcher"
+      ]
+    },
+    {
+      "sku": "K1-33",
+      "category": "K1",
+      "categoryName": "AI/ML es Adattudomanyi Kurzusok",
+      "name": "C# & .NET 9 Academy — Trilingual Interactive C# 13",
+      "languages": [
+        "IT"
+      ],
+      "platform": "HU/EN/ZH",
+      "status": "QUARANTINE",
+      "portal": "Igen",
+      "model": "academy.ngdatlas.com",
+      "priceHuf": "Freemium (49 alap) + Pro Builder / Team (Stripe kesz)",
+      "priceIntl": "6990 Ft/ho (4590 Ft eves)",
+      "notes": "$19/mo ($12/mo annual)",
+      "liveUrl": "https://ngdgabi.github.io/csharp-dotnet-academy/",
+      "githubUrl": "https://github.com/ngdgabi/csharp-dotnet-academy",
+      "quickWinRank": 0,
+      "personas": [
+        "ai-engineer",
+        "researcher"
+      ]
+    },
+    {
+      "sku": "K1-34",
+      "category": "K1",
+      "categoryName": "AI/ML es Adattudomanyi Kurzusok",
+      "name": "Java 21 & Spring Boot Academy — Trilingual Enterprise Java & Agentic AI Studio",
+      "languages": [
+        "HU",
+        "EN",
+        "ZH"
+      ],
+      "platform": "Statikus Web + Virtual Threads Debugger + Weather Desk (Optional.empty vs 0C) + Spring AI MCP + Stripe Kit",
+      "status": "LIVE",
+      "portal": "academy.ngdatlas.com",
+      "model": "Freemium (49 alap) + Pro Builder / Team (Stripe kesz)",
+      "priceHuf": "6990 Ft/ho (4590 Ft eves)",
+      "priceIntl": "$19/mo ($12/mo annual)",
+      "notes": "54 lecke, 6 jatek, Records, Virtual Threads & Spring AI MCP Pro laborok, Refero+Figma design",
+      "liveUrl": "https://ngdgabi.github.io/java-spring-academy/",
+      "githubUrl": "https://github.com/ngdgabi/java-spring-academy",
+      "quickWinRank": 0,
+      "personas": [
+        "ai-engineer",
+        "researcher"
+      ]
+    },
+    {
+      "sku": "K1-35",
+      "category": "K1",
+      "categoryName": "AI/ML es Adattudomanyi Kurzusok",
+      "name": "React & Next.js Academy — Trilingual Interactive React 19",
+      "languages": [
+        "IT"
+      ],
+      "platform": "HU/EN/ZH",
+      "status": "QUARANTINE",
+      "portal": "Igen",
+      "model": "academy.ngdatlas.com",
+      "priceHuf": "Freemium (49 alap) + Pro Builder / Team (Stripe kesz)",
+      "priceIntl": "6990 Ft/ho (4590 Ft eves)",
+      "notes": "$19/mo ($12/mo annual)",
+      "liveUrl": "https://ngdgabi.github.io/react-nextjs-academy/",
+      "githubUrl": "https://github.com/ngdgabi/react-nextjs-academy",
+      "quickWinRank": 0,
+      "personas": [
+        "ai-engineer",
+        "researcher"
+      ]
+    },
+    {
+      "sku": "K1-36",
+      "category": "K1",
+      "categoryName": "AI/ML es Adattudomanyi Kurzusok",
+      "name": "Vue 3 & Nuxt 4 Academy — Trilingual Reactive Composition API & Agentic Studio",
+      "languages": [
+        "HU",
+        "EN",
+        "ZH"
+      ],
+      "platform": "Statikus Web + Reactivity Debugger + Weather Desk (ref(null) vs 0C) + Nitro/MCP Studio + Stripe Kit",
+      "status": "LIVE",
+      "portal": "academy.ngdatlas.com",
+      "model": "Freemium (49 alap) + Pro Builder / Team (Stripe kesz)",
+      "priceHuf": "6990 Ft/ho (4590 Ft eves)",
+      "priceIntl": "$19/mo ($12/mo annual)",
+      "notes": "54 lecke, 6 jatek, Pinia, Nuxt Nitro & Edge AI Agent Pro laborok, Refero+Figma design",
+      "liveUrl": "https://ngdgabi.github.io/vue-nuxt-academy/",
+      "githubUrl": "https://github.com/ngdgabi/vue-nuxt-academy",
+      "quickWinRank": 0,
+      "personas": [
+        "ai-engineer",
+        "researcher"
+      ]
+    },
+    {
+      "sku": "K1-37",
+      "category": "K1",
+      "categoryName": "AI/ML es Adattudomanyi Kurzusok",
+      "name": "Svelte 5 & SvelteKit Academy — Trilingual Runes Reactivity & Agentic Web Studio",
+      "languages": [
+        "HU",
+        "EN",
+        "ZH"
+      ],
+      "platform": "Statikus Web + Runes Step Debugger + Weather Desk ($state(null) vs 0C) + SvelteKit/MCP Studio + Stripe Kit",
+      "status": "LIVE",
+      "portal": "academy.ngdatlas.com",
+      "model": "Freemium (49 alap) + Pro Builder / Team (Stripe kesz)",
+      "priceHuf": "6990 Ft/ho (4590 Ft eves)",
+      "priceIntl": "$19/mo ($12/mo annual)",
+      "notes": "54 lecke, 6 jatek, Svelte 5 Runes, Form Actions & Edge Agent Pro laborok, Refero+Figma design",
+      "liveUrl": "https://ngdgabi.github.io/svelte-academy/",
+      "githubUrl": "https://github.com/ngdgabi/svelte-academy",
+      "quickWinRank": 0,
+      "personas": [
+        "ai-engineer",
+        "researcher"
+      ]
+    },
+    {
+      "sku": "K1-38",
+      "category": "K1",
+      "categoryName": "AI/ML es Adattudomanyi Kurzusok",
+      "name": "Swift 6 & SwiftUI Academy — Trilingual Apple Platform & Agentic CoreML Studio",
+      "languages": [
+        "HU",
+        "EN",
+        "ZH"
+      ],
+      "platform": "Statikus Web + Actor/State Debugger + Weather Desk (Double? nil vs 0C) + AppIntents/MCP Studio + Stripe Kit",
+      "status": "LIVE",
+      "portal": "academy.ngdatlas.com",
+      "model": "Freemium (49 alap) + Pro Builder / Team (Stripe kesz)",
+      "priceHuf": "6990 Ft/ho (4590 Ft eves)",
+      "priceIntl": "$19/mo ($12/mo annual)",
+      "notes": "54 lecke, 6 jatek, Swift 6 Strict Concurrency, SwiftData & AppIntents MCP Pro laborok, Refero+Figma design",
+      "liveUrl": "https://ngdgabi.github.io/swift-swiftui-academy/",
+      "githubUrl": "https://github.com/ngdgabi/swift-swiftui-academy",
+      "quickWinRank": 0,
+      "personas": [
+        "ai-engineer",
+        "researcher"
+      ]
+    },
+    {
+      "sku": "K1-39",
+      "category": "K1",
+      "categoryName": "AI/ML es Adattudomanyi Kurzusok",
+      "name": "Kotlin & Multiplatform Academy — Trilingual Coroutines",
+      "languages": [
+        "IT"
+      ],
+      "platform": "HU/EN/ZH",
+      "status": "QUARANTINE",
+      "portal": "Igen",
+      "model": "academy.ngdatlas.com",
+      "priceHuf": "Freemium (49 alap) + Pro Builder / Team (Stripe kesz)",
+      "priceIntl": "6990 Ft/ho (4590 Ft eves)",
+      "notes": "$19/mo ($12/mo annual)",
+      "liveUrl": "https://ngdgabi.github.io/kotlin-academy/",
+      "githubUrl": "https://github.com/ngdgabi/kotlin-academy",
+      "quickWinRank": 0,
+      "personas": [
+        "ai-engineer",
+        "researcher"
+      ]
+    },
+    {
+      "sku": "K1-40",
+      "category": "K1",
+      "categoryName": "AI/ML es Adattudomanyi Kurzusok",
+      "name": "SQL & PostgreSQL Academy — Trilingual Relational Design",
+      "languages": [
+        "IT"
+      ],
+      "platform": "HU/EN/ZH",
+      "status": "QUARANTINE",
+      "portal": "Igen",
+      "model": "academy.ngdatlas.com",
+      "priceHuf": "Freemium (49 alap) + Pro Builder / Team (Stripe kesz)",
+      "priceIntl": "6990 Ft/ho (4590 Ft eves)",
+      "notes": "$19/mo ($12/mo annual)",
+      "liveUrl": "https://ngdgabi.github.io/sql-postgres-academy/",
+      "githubUrl": "https://github.com/ngdgabi/sql-postgres-academy",
+      "quickWinRank": 0,
+      "personas": [
+        "ai-engineer",
+        "researcher"
+      ]
+    },
+    {
+      "sku": "K1-41",
+      "category": "K1",
+      "categoryName": "AI/ML es Adattudomanyi Kurzusok",
+      "name": "Elixir & Phoenix Academy — Trilingual BEAM",
+      "languages": [
+        "IT"
+      ],
+      "platform": "HU/EN/ZH",
+      "status": "QUARANTINE",
+      "portal": "ELES",
+      "model": "Igen",
+      "priceHuf": "academy.ngdatlas.com",
+      "priceIntl": "Freemium (49 alap) + Pro Builder / Team (Stripe kesz)",
+      "notes": "6990 Ft/ho (4590 Ft eves)",
+      "liveUrl": "https://ngdgabi.github.io/elixir-phoenix-academy/",
+      "githubUrl": "https://github.com/ngdgabi/elixir-phoenix-academy",
+      "quickWinRank": 0,
+      "personas": [
+        "ai-engineer",
+        "researcher"
+      ]
+    },
+    {
+      "sku": "K1-42",
+      "category": "K1",
+      "categoryName": "AI/ML es Adattudomanyi Kurzusok",
+      "name": "Zig Systems Academy — Trilingual Comptime",
+      "languages": [
+        "IT"
+      ],
+      "platform": "HU/EN/ZH",
+      "status": "QUARANTINE",
+      "portal": "Igen",
+      "model": "academy.ngdatlas.com",
+      "priceHuf": "Freemium (49 alap) + Pro Builder / Team (Stripe kesz)",
+      "priceIntl": "6990 Ft/ho (4590 Ft eves)",
+      "notes": "$19/mo ($12/mo annual)",
+      "liveUrl": "https://ngdgabi.github.io/zig-academy/",
+      "githubUrl": "https://github.com/ngdgabi/zig-academy",
+      "quickWinRank": 0,
+      "personas": [
+        "ai-engineer",
+        "researcher"
+      ]
+    },
+    {
+      "sku": "K1-43",
+      "category": "K1",
+      "categoryName": "AI/ML es Adattudomanyi Kurzusok",
+      "name": "PHP 8.4 & Laravel 12 Academy — Trilingual Modern PHP",
+      "languages": [
+        "IT"
+      ],
+      "platform": "HU/EN/ZH",
+      "status": "QUARANTINE",
+      "portal": "Igen",
+      "model": "academy.ngdatlas.com",
+      "priceHuf": "Freemium (49 alap) + Pro Builder / Team (Stripe kesz)",
+      "priceIntl": "6990 Ft/ho (4590 Ft eves)",
+      "notes": "$19/mo ($12/mo annual)",
+      "liveUrl": "https://ngdgabi.github.io/php-laravel-academy/",
+      "githubUrl": "https://github.com/ngdgabi/php-laravel-academy",
+      "quickWinRank": 0,
+      "personas": [
+        "ai-engineer",
+        "researcher"
+      ]
+    },
+    {
+      "sku": "K1-44",
+      "category": "K1",
+      "categoryName": "AI/ML es Adattudomanyi Kurzusok",
+      "name": "Flutter & Dart 3 Academy — Trilingual Cross-Platform UI & Agentic Mobile Studio",
+      "languages": [
+        "HU",
+        "EN",
+        "ZH"
+      ],
+      "platform": "Statikus Web + Widget Tree Debugger + Weather Desk (double? null vs 0C) + Riverpod/MCP Studio + Stripe Kit",
+      "status": "LIVE",
+      "portal": "academy.ngdatlas.com",
+      "model": "Freemium (49 alap) + Pro Builder / Team (Stripe kesz)",
+      "priceHuf": "6990 Ft/ho (4590 Ft eves)",
+      "priceIntl": "$19/mo ($12/mo annual)",
+      "notes": "54 lecke, 6 jatek, Dart 3 Sound Null Safety, Impeller & Cross-Platform Agent Pro laborok",
+      "liveUrl": "https://ngdgabi.github.io/flutter-dart-academy/",
+      "githubUrl": "https://github.com/ngdgabi/flutter-dart-academy",
+      "quickWinRank": 0,
+      "personas": [
+        "ai-engineer",
+        "researcher"
+      ]
+    },
+    {
+      "sku": "K1-45",
+      "category": "K1",
+      "categoryName": "AI/ML es Adattudomanyi Kurzusok",
+      "name": "Bash & Linux DevOps Academy — Trilingual POSIX Automation & Agentic SRE Studio",
+      "languages": [
+        "HU",
+        "EN",
+        "ZH"
+      ],
+      "platform": "Statikus Web + Pipeline Step Debugger + Weather Desk (unset vs 0C) + CLI/MCP Studio + Stripe Kit",
+      "status": "LIVE",
+      "portal": "academy.ngdatlas.com",
+      "model": "Freemium (49 alap) + Pro Builder / Team (Stripe kesz)",
+      "priceHuf": "6990 Ft/ho (4590 Ft eves)",
+      "priceIntl": "$19/mo ($12/mo annual)",
+      "notes": "54 lecke, 6 jatek, set -euo pipefail, jq, systemd & Agentic SRE Runbook MCP Pro laborok",
+      "liveUrl": "https://ngdgabi.github.io/bash-devops-academy/",
+      "githubUrl": "https://github.com/ngdgabi/bash-devops-academy",
+      "quickWinRank": 0,
+      "personas": [
+        "ai-engineer",
+        "researcher"
+      ]
+    },
+    {
+      "sku": "K1-46",
+      "category": "K1",
+      "categoryName": "AI/ML es Adattudomanyi Kurzusok",
+      "name": "Docker & Kubernetes Academy — Trilingual Cloud-Native & Agentic Sandbox Orchestration",
+      "languages": [
+        "HU",
+        "EN",
+        "ZH"
+      ],
+      "platform": "Statikus Web + Pod Lifecycle Debugger + Weather Desk (ConfigMap nil vs 0C) + K8s/MCP Studio + Stripe Kit",
+      "status": "LIVE",
+      "portal": "academy.ngdatlas.com",
+      "model": "Freemium (49 alap) + Pro Builder / Team (Stripe kesz)",
+      "priceHuf": "6990 Ft/ho (4590 Ft eves)",
+      "priceIntl": "$19/mo ($12/mo annual)",
+      "notes": "54 lecke, 6 jatek, Multi-stage builds, Helm, RBAC & Isolated Agent Sandbox Pro laborok",
+      "liveUrl": "https://ngdgabi.github.io/docker-k8s-academy/",
+      "githubUrl": "https://github.com/ngdgabi/docker-k8s-academy",
+      "quickWinRank": 0,
+      "personas": [
+        "ai-engineer",
+        "researcher"
+      ]
+    },
+    {
+      "sku": "K1-47",
+      "category": "K1",
+      "categoryName": "AI/ML es Adattudomanyi Kurzusok",
+      "name": "GraphQL & Modern API Academy — Trilingual Typed Schemas",
+      "languages": [
+        "IT"
+      ],
+      "platform": "HU/EN/ZH",
+      "status": "QUARANTINE",
+      "portal": "Igen",
+      "model": "academy.ngdatlas.com",
+      "priceHuf": "Freemium (49 alap) + Pro Builder / Team (Stripe kesz)",
+      "priceIntl": "6990 Ft/ho (4590 Ft eves)",
+      "notes": "$19/mo ($12/mo annual)",
+      "liveUrl": "https://ngdgabi.github.io/graphql-api-academy/",
+      "githubUrl": "https://github.com/ngdgabi/graphql-api-academy",
+      "quickWinRank": 0,
+      "personas": [
+        "ai-engineer",
+        "researcher"
+      ]
+    },
+    {
+      "sku": "K1-48",
+      "category": "K1",
+      "categoryName": "AI/ML es Adattudomanyi Kurzusok",
+      "name": "Julia & Scientific Computing Academy — Trilingual Multiple Dispatch & Agentic SciML",
+      "languages": [
+        "HU",
+        "EN",
+        "ZH"
+      ],
+      "platform": "Statikus Web + Dispatch Debugger + Weather Desk (missing/nothing vs 0C) + SciML/MCP Studio + Stripe Kit",
+      "status": "LIVE",
+      "portal": "academy.ngdatlas.com",
+      "model": "Freemium (49 alap) + Pro Builder / Team (Stripe kesz)",
+      "priceHuf": "6990 Ft/ho (4590 Ft eves)",
+      "priceIntl": "$19/mo ($12/mo annual)",
+      "notes": "54 lecke, 6 jatek, Multiple Dispatch, DifferentialEquations.jl & Agentic SciML Pro laborok",
+      "liveUrl": "https://ngdgabi.github.io/julia-academy/",
+      "githubUrl": "https://github.com/ngdgabi/julia-academy",
+      "quickWinRank": 0,
+      "personas": [
+        "ai-engineer",
+        "researcher"
+      ]
+    },
+    {
+      "sku": "K1-49",
+      "category": "K1",
+      "categoryName": "AI/ML es Adattudomanyi Kurzusok",
+      "name": "Solidity & Web3 Security Academy — Trilingual EVM Smart Contracts & Agentic Auditing",
+      "languages": [
+        "HU",
+        "EN",
+        "ZH"
+      ],
+      "platform": "Statikus Web + EVM Storage Debugger + Weather Desk (hasReading bool vs 0C) + Foundry/MCP Studio + Stripe Kit",
+      "status": "LIVE",
+      "portal": "academy.ngdatlas.com",
+      "model": "Freemium (49 alap) + Pro Builder / Team (Stripe kesz)",
+      "priceHuf": "6990 Ft/ho (4590 Ft eves)",
+      "priceIntl": "$19/mo ($12/mo annual)",
+      "notes": "54 lecke, 6 jatek, CEI Pattern, Foundry Fuzzing & Autonomous Audit Agent Pro laborok",
+      "liveUrl": "https://ngdgabi.github.io/solidity-web3-academy/",
+      "githubUrl": "https://github.com/ngdgabi/solidity-web3-academy",
       "quickWinRank": 0,
       "personas": [
         "ai-engineer",

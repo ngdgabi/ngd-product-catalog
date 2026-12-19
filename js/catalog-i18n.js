@@ -20,16 +20,16 @@ window.NGD_CATALOG_LOGOS = {
 window.NGD_CATALOG_I18N = {
   hu: {
     brandSub: "Egységes Termékpaletta · 2026",
-    nav: { pillars: "Pillérek", flagship: "2026 Újdonságok", catalog: "Teljes Katalógus", ecosystem: "Ökoszisztéma", openCatalog: "Katalógus ↓" },
+    nav: { pillars: "Pillérek", synergies: "Szinergiák", flagship: "2026 Újdonságok", catalog: "Teljes Katalógus", ecosystem: "Ökoszisztéma", openCatalog: "Katalógus ↓" },
     hero: {
       kicker: "NGD ATLAS 2026 · EGYSÉGES TERMÉKPORTFÓLIÓ",
       edition: "FRISSÍTVE: 2026. DECEMBER · HU / EN / 中文",
       title1: "Tudás, szoftver,",
       title2: "egy egységes atlaszban.",
       lede: "Dr. habil. Nagy Gábor Dániel teljes, 2026-ra frissített digitális termékpalettája: AI, Rust és kvantum-akadémiák, többnyelvű egyetemi LMS rendszerek, natív macOS alkalmazások, kreatív játékstúdió és Kína-biztos kutatási platformok.",
-      ctaBrowse: "129 termék böngészése",
-      ctaFlagship: "Decemberi újdonságok",
-      ctaFigma: "Figma Design System ↗",
+      ctaBrowse: "151 termék böngészése",
+      ctaFlagship: "Szinergiák & 45 újdonság",
+      ctaFigma: "Figma 23-Academy & Synergy ↗",
       mProducts: "Publikus termék",
       mLive: "Élő webes portál",
       mRepos: "GitHub repó",
@@ -50,8 +50,21 @@ window.NGD_CATALOG_I18N = {
     },
     flagship: {
       kicker: "2026. DECEMBERI KÖZPONTI ÚJDONSÁGOK",
-      title: "23 új termék hozzáadva a portfólióhoz",
-      sub: "A Rust Academytől a cnproof.com-on át a 4-nyelvű matematikai, kvantum- és egyetemi rendszerekig."
+      title: "45 új termék — köztük 23 Poliglott Programozási Akadémia",
+      sub: "Rust, TypeScript, Ruby on Rails, Python, Go, C++, C#, Java, React, Vue, Svelte, Swift, Kotlin, SQL, Elixir, Zig, PHP, Flutter, Bash, Docker/K8s, GraphQL, Julia és Solidity."
+    },
+    synergies: {
+      kicker: "EGYÜTTES SZINERGIA-TÉRKÉP · 23 AKADÉMIA × 151 TERMÉK",
+      title: "5 Stratégiai Csomag & Ökoszisztéma Szinergia",
+      sub: "Kattints bármelyik szinergia-útvonalra, és a katalógus azonnal összegyűjti az egymásra épülő akadémiákat és termékeket!",
+      filterBtn: "Csomag termékeinek mutatása →",
+      bundles: [
+        { id: "fullstack-ai", tag: "270 LECKE · SAAS + AI", title: "Full-Stack AI Builder Suite", desc: "TypeScript + React/Next.js + Python + SQL/Postgres + Docker/K8s + FounderOS + AI Builder Pro Path.", skus: ["K1-28","K1-35","K1-30","K1-40","K1-46","K1-25","K4-12"] },
+        { id: "systems-mcp", tag: "270 LECKE · AGENT INFRA", title: "High-Performance Systems & MCP", desc: "Rust + Zig + C++ + Go + Bash/DevOps + Multi-Agent Orchestrator + LLM Inference Workshop.", skus: ["K1-20","K1-42","K1-32","K1-31","K1-45","K1-27","K1-07"] },
+        { id: "indie-apple", tag: "270 LECKE · MOBILE + SAAS", title: "Indie Apple & SaaS Maker Stack", desc: "Swift/SwiftUI + Kotlin + Flutter + Ruby on Rails + PHP/Laravel + DuoFiler + Számlázz Invoicer.", skus: ["K1-38","K1-39","K1-44","K1-29","K1-43","K4-13","K4-14"] },
+        { id: "quant-sci", tag: "270 LECKE · QUANT + RESEARCH", title: "Quantitative & Scientific AI", desc: "Python + Julia + C++ + SQL + Linear Algebra + Discrete Math + Quant Trading + Quantum + Scholar Atlas.", skus: ["K1-30","K1-48","K1-32","K1-40","K1-23","K1-22","K1-24","K1-21","K5-02","K5-06"] },
+        { id: "cnproof-lms", tag: "1 242 LECKE · GLOBAL B2E", title: "CNPROOF & Egyetemi LMS Flywheel", desc: "Mind a 23 trilingvális akadémia (HU/EN/中文) összekötve a cnproof.com, SZTE/PTE LMS, ELTE Open Access és Stripe gerinccel.", skus: ["K2-28","K2-12","K2-13","K2-31","K2-32","K1-20","K1-28","K1-29","K1-30"] }
+      ]
     },
     directory: {
       kicker: "TELJES TERMÉKINDEX · K1–K9 (KARANTÉN-MENTES NYILVÁNOS KIADÁS)",
@@ -76,7 +89,7 @@ window.NGD_CATALOG_I18N = {
     },
     closing: {
       title: "Készen áll az együttműködésre, licencelésre vagy egyetemi bevezetésre?",
-      sub: "A teljes 129 termékes nyilvános katalógus szinkronban fut a GitHub forrással, és 1 lépésben beköthető a cnproof.com/catalog vagy academy.ngdatlas.com alá.",
+      sub: "A teljes 151 termékes nyilvános katalógus (köztük 23 poliglott programozási akadémiával) szinkronban fut a GitHub forrással, és 1 lépésben beköthető a cnproof.com/catalog vagy academy.ngdatlas.com alá.",
       btnRepo: "GitHub Katalógus Repó",
       btnCnproof: "cnproof.com Megnyitása",
       btnRust: "Rust Academy Megnyitása",
@@ -89,16 +102,16 @@ window.NGD_CATALOG_I18N = {
   },
   en: {
     brandSub: "Unified Product Portfolio · 2026",
-    nav: { pillars: "Pillars", flagship: "Dec 2026 New", catalog: "Full Catalog", ecosystem: "Ecosystem", openCatalog: "Catalog ↓" },
+    nav: { pillars: "Pillars", synergies: "Synergies", flagship: "Dec 2026 New", catalog: "Full Catalog", ecosystem: "Ecosystem", openCatalog: "Catalog ↓" },
     hero: {
       kicker: "NGD ATLAS 2026 · UNIFIED PRODUCT SHOWCASE",
       edition: "UPDATED: DECEMBER 2026 · HU / EN / 中文",
       title1: "Knowledge & software,",
       title2: "curated in one atlas.",
       lede: "The complete 2026 product portfolio of Dr. habil. Gábor Dániel Nagy: AI, Rust & Quantum academies, multilingual university LMS platforms, native macOS apps, creative game studio, and China-proof research tools.",
-      ctaBrowse: "Browse 129 products",
-      ctaFlagship: "December highlights",
-      ctaFigma: "Figma Design System ↗",
+      ctaBrowse: "Browse 151 products",
+      ctaFlagship: "Synergies & 45 new",
+      ctaFigma: "Figma 23-Academy & Synergy ↗",
       mProducts: "Public products",
       mLive: "Live web portals",
       mRepos: "GitHub repos",
@@ -119,8 +132,21 @@ window.NGD_CATALOG_I18N = {
     },
     flagship: {
       kicker: "DECEMBER 2026 PORTFOLIO EXPANSION",
-      title: "23 new products integrated into the catalog",
-      sub: "From Rust Academy and cnproof.com to quadrilingual math, quantum, and academic research suites."
+      title: "45 new products — including 23 Polyglot Coding Academies",
+      sub: "Rust, TypeScript, Ruby on Rails, Python, Go, C++, C#, Java, React, Vue, Svelte, Swift, Kotlin, SQL, Elixir, Zig, PHP, Flutter, Bash, Docker/K8s, GraphQL, Julia & Solidity."
+    },
+    synergies: {
+      kicker: "CROSS-PORTFOLIO SYNERGY MAP · 23 ACADEMIES × 151 PRODUCTS",
+      title: "5 Strategic Bundles & Ecosystem Synergies",
+      sub: "Click any synergy pathway below to filter the live catalog to its connected academies, apps, and research tools.",
+      filterBtn: "Filter bundle products →",
+      bundles: [
+        { id: "fullstack-ai", tag: "270 LESSONS · SAAS + AI", title: "Full-Stack AI Builder Suite", desc: "TypeScript + React/Next.js + Python + SQL/Postgres + Docker/K8s + FounderOS + AI Builder Pro Path.", skus: ["K1-28","K1-35","K1-30","K1-40","K1-46","K1-25","K4-12"] },
+        { id: "systems-mcp", tag: "270 LESSONS · AGENT INFRA", title: "High-Performance Systems & MCP", desc: "Rust + Zig + C++ + Go + Bash/DevOps + Multi-Agent Orchestrator + LLM Inference Workshop.", skus: ["K1-20","K1-42","K1-32","K1-31","K1-45","K1-27","K1-07"] },
+        { id: "indie-apple", tag: "270 LESSONS · MOBILE + SAAS", title: "Indie Apple & SaaS Maker Stack", desc: "Swift/SwiftUI + Kotlin + Flutter + Ruby on Rails + PHP/Laravel + DuoFiler + Számlázz Invoicer.", skus: ["K1-38","K1-39","K1-44","K1-29","K1-43","K4-13","K4-14"] },
+        { id: "quant-sci", tag: "270 LESSONS · QUANT + RESEARCH", title: "Quantitative & Scientific AI", desc: "Python + Julia + C++ + SQL + Linear Algebra + Discrete Math + Quant Trading + Quantum + Scholar Atlas.", skus: ["K1-30","K1-48","K1-32","K1-40","K1-23","K1-22","K1-24","K1-21","K5-02","K5-06"] },
+        { id: "cnproof-lms", tag: "1,242 LESSONS · GLOBAL B2E", title: "CNPROOF & University LMS Flywheel", desc: "All 23 trilingual academies (HU/EN/中文) wired into cnproof.com, SZTE/PTE LMS, ELTE Open Access & Stripe.", skus: ["K2-28","K2-12","K2-13","K2-31","K2-32","K1-20","K1-28","K1-29","K1-30"] }
+      ]
     },
     directory: {
       kicker: "COMPLETE INDEX · K1–K9 (PUBLIC QUARANTINE-FREE EDITION)",
@@ -145,7 +171,7 @@ window.NGD_CATALOG_I18N = {
     },
     closing: {
       title: "Ready for licensing, institutional deployment, or strategic collaboration?",
-      sub: "This sanitized 129-product showcase stays continuously synced with GitHub and includes a ready-to-drop Caddy route for cnproof.com/catalog.",
+      sub: "This sanitized 151-product showcase (including 23 polyglot coding academies) stays continuously synced with GitHub and includes a ready-to-drop Caddy route for cnproof.com/catalog.",
       btnRepo: "GitHub Catalog Repo",
       btnCnproof: "Visit cnproof.com",
       btnRust: "Open Rust Academy",
@@ -158,16 +184,16 @@ window.NGD_CATALOG_I18N = {
   },
   zh: {
     brandSub: "统一产品矩阵与目录 · 2026",
-    nav: { pillars: "六大支柱", flagship: "2026 新品", catalog: "完整目录", ecosystem: "生态链接", openCatalog: "浏览目录 ↓" },
+    nav: { pillars: "六大支柱", synergies: "协同矩阵", flagship: "2026 新品", catalog: "完整目录", ecosystem: "生态链接", openCatalog: "浏览目录 ↓" },
     hero: {
       kicker: "NGD ATLAS 2026 · 全系列数字产品矩阵",
       edition: "更新于 2026 年 12 月 · HU / EN / 中文",
       title1: "知识与软件，",
       title2: "汇聚于一座全景图谱。",
       lede: "Dr. habil. Nagy Gábor Dániel 2026 年完整数字产品矩阵：AI、Rust 与量子计算学院、多语言高校 LMS 平台、原生 macOS 应用、创意游戏工作室及面向中国合规的科研出版工具。",
-      ctaBrowse: "浏览 129 款产品",
-      ctaFlagship: "12 月新增亮点",
-      ctaFigma: "Figma 设计系统 ↗",
+      ctaBrowse: "浏览 151 款产品",
+      ctaFlagship: "协同矩阵与 45 款新品",
+      ctaFigma: "Figma 23 学院与协同图谱 ↗",
       mProducts: "公开产品总数",
       mLive: "在线可访问站点",
       mRepos: "GitHub 仓库",
@@ -188,8 +214,21 @@ window.NGD_CATALOG_I18N = {
     },
     flagship: {
       kicker: "2026 年 12 月重大扩展",
-      title: "新增 23 款旗舰数字产品",
-      sub: "涵盖 Rust Academy、cnproof.com、四语数学与量子计算学院及科研办公套件。"
+      title: "新增 45 款产品 —— 含 23 所多语言编程学院",
+      sub: "全面覆盖 Rust、TypeScript、Rails、Python、Go、C++、C#、Java、React、Vue、Svelte、Swift、Kotlin、SQL、Elixir、Zig、PHP、Flutter、Bash、Docker/K8s、GraphQL、Julia 与 Solidity。"
+    },
+    synergies: {
+      kicker: "跨产品协同矩阵 · 23 所学院 × 151 款产品",
+      title: "五大战略组合与生态飞轮",
+      sub: "点击任意协同组合，立即在下方目录中筛选其关联的编程学院、应用与科研工具。",
+      filterBtn: "查看组合产品 →",
+      bundles: [
+        { id: "fullstack-ai", tag: "270 节课 · 全栈 AI", title: "Full-Stack AI 全栈构建套件", desc: "TypeScript + React/Next.js + Python + SQL/Postgres + Docker/K8s + FounderOS + AI Builder Pro Path。", skus: ["K1-28","K1-35","K1-30","K1-40","K1-46","K1-25","K4-12"] },
+        { id: "systems-mcp", tag: "270 节课 · 底层智能体", title: "高性能系统与 MCP 基础设施", desc: "Rust + Zig + C++ + Go + Bash/DevOps + Multi-Agent Orchestrator + LLM 推理工坊。", skus: ["K1-20","K1-42","K1-32","K1-31","K1-45","K1-27","K1-07"] },
+        { id: "indie-apple", tag: "270 节课 · 独立 SaaS", title: "独立苹果与移动 SaaS 套装", desc: "Swift/SwiftUI + Kotlin + Flutter + Ruby on Rails + PHP/Laravel + DuoFiler + 开票引擎。", skus: ["K1-38","K1-39","K1-44","K1-29","K1-43","K4-13","K4-14"] },
+        { id: "quant-sci", tag: "270 节课 · 量化与科研", title: "量化金融与科学计算 AI 路径", desc: "Python + Julia + C++ + SQL + 线性代数 + 离散数学 + 量化交易 + 量子计算 + Scholar Atlas。", skus: ["K1-30","K1-48","K1-32","K1-40","K1-23","K1-22","K1-24","K1-21","K5-02","K5-06"] },
+        { id: "cnproof-lms", tag: "1,242 节课 · 全球高校", title: "CNPROOF 与高校 LMS 飞轮", desc: "全部 23 所三语学院无缝对接 cnproof.com、SZTE/PTE 高校 LMS、ELTE 开放获取与统一支付。", skus: ["K2-28","K2-12","K2-13","K2-31","K2-32","K1-20","K1-28","K1-29","K1-30"] }
+      ]
     },
     directory: {
       kicker: "全量公开索引 · K1–K9（已严格过滤内部隔离项）",
@@ -214,7 +253,7 @@ window.NGD_CATALOG_I18N = {
     },
     closing: {
       title: "欢迎高校合作、企业授权或定制化部署",
-      sub: "本 129 款公开产品目录与 GitHub 仓库实时同步，并附带一键接入 cnproof.com/catalog 的 Caddy 部署方案。",
+      sub: "本 151 款公开产品目录（含 23 所三语编程学院）与 GitHub 仓库实时同步，并附带一键接入 cnproof.com/catalog 的 Caddy 部署方案。",
       btnRepo: "GitHub 目录仓库",
       btnCnproof: "访问 cnproof.com",
       btnRust: "打开 Rust Academy",
