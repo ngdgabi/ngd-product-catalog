@@ -1,9 +1,9 @@
 {
   "generatedAt": "2026-12-19",
   "owner": "Dr. habil. Nagy Gábor Dániel · NGD Atlas",
-  "totalCount": 129,
-  "liveWebCount": 28,
-  "githubCount": 79,
+  "totalCount": 131,
+  "liveWebCount": 30,
+  "githubCount": 81,
   "items": [
     {
       "sku": "K1-01",
@@ -672,6 +672,56 @@
       "notes": "Tobbmodellu autonom agens koordinacios motor",
       "liveUrl": "",
       "githubUrl": "https://github.com/ngdgabi/multi-agent-orchestrator",
+      "quickWinRank": 0,
+      "personas": [
+        "ai-engineer",
+        "researcher"
+      ]
+    },
+    {
+      "sku": "K1-28",
+      "category": "K1",
+      "categoryName": "AI/ML es Adattudomanyi Kurzusok",
+      "name": "TypeScript Academy — Trilingual Interactive TypeScript & Agentic AI Engineering",
+      "languages": [
+        "HU",
+        "EN",
+        "ZH"
+      ],
+      "platform": "Statikus Web + Type Step Debugger + Weather Desk + MCP/Zod Studio + Figma + Stripe Kit",
+      "status": "LIVE",
+      "portal": "academy.ngdatlas.com",
+      "model": "Freemium (49 alap) + Pro Builder / Team (Stripe kesz)",
+      "priceHuf": "6990 Ft/ho (4590 Ft eves)",
+      "priceIntl": "$19/mo ($12/mo annual)",
+      "notes": "54 lecke, 6 jatek, MCP+Zod & VM Sandbox Pro laborok, Refero+Figma Cobalt Obsidian design",
+      "liveUrl": "https://ngdgabi.github.io/typescript-academy/",
+      "githubUrl": "https://github.com/ngdgabi/typescript-academy",
+      "quickWinRank": 0,
+      "personas": [
+        "ai-engineer",
+        "researcher"
+      ]
+    },
+    {
+      "sku": "K1-29",
+      "category": "K1",
+      "categoryName": "AI/ML es Adattudomanyi Kurzusok",
+      "name": "Ruby on Rails Academy — Trilingual Interactive Rails 8 & Agentic AI Engineering",
+      "languages": [
+        "HU",
+        "EN",
+        "ZH"
+      ],
+      "platform": "Statikus Web + ActiveRecord/Hotwire Debugger + Weather Desk + Solid Queue/MCP Studio + Figma + Stripe Kit",
+      "status": "LIVE",
+      "portal": "academy.ngdatlas.com",
+      "model": "Freemium (49 alap) + Pro Builder / Team (Stripe & Pay Gem kesz)",
+      "priceHuf": "6990 Ft/ho (4590 Ft eves)",
+      "priceIntl": "$19/mo ($12/mo annual)",
+      "notes": "54 lecke, 6 jatek, pgvector RAG & Pundit Policy Pro laborok, Refero+Figma Crimson Obsidian design",
+      "liveUrl": "https://ngdgabi.github.io/rails-academy/",
+      "githubUrl": "https://github.com/ngdgabi/rails-academy",
       "quickWinRank": 0,
       "personas": [
         "ai-engineer",
